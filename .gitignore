@@ -1,0 +1,9 @@
+music/inbox/*
+music/library/*
+music/archive/*
+audio/sfx/inbox/*
+audio/sfx/library/*
+audio/sfx/archive/*
+!*/.gitkeep
+music-index.json
+sfx-index.json

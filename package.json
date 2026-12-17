@@ -1,0 +1,7 @@
+{
+  "name": "@krillinai/media-packs",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "Catalogs and local mounting conventions for Auteur music and sound effects."
+}

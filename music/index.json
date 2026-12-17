@@ -1,0 +1,2902 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-17T02:03:40.401Z",
+  "root": "music",
+  "policy": {
+    "originalsStayInInbox": true,
+    "binariesInGit": false,
+    "rightsRequireManualVerification": true,
+    "autoTagsNeedReview": true
+  },
+  "summary": {
+    "total": 50,
+    "unique": 50,
+    "duplicates": 0,
+    "totalBytes": 315203725,
+    "pendingAudioAnalysis": 15,
+    "editorialProfiles": [
+      "apple-product-ad",
+      "business-news",
+      "calm-tech-story",
+      "ceremony-announcement",
+      "cinematic-reveal",
+      "finance-explainer",
+      "github-roundup",
+      "groove-driven",
+      "kinetic-typography",
+      "major-announcement",
+      "playful-social",
+      "premium-product-film",
+      "product-explainer",
+      "seasonal",
+      "short-form-hook"
+    ],
+    "audioLoudnessAnalyzed": 35
+  },
+  "tracks": [
+    {
+      "id": "music-001",
+      "originalName": "大事件-Epic Background Music • Uplifting Cinematic Sound for Adventure Films, Victories and Heroic Journeys-iQpkb6SdBHM.mp3",
+      "title": "Epic Background Music • Uplifting Cinematic Sound for Adventure Films, Victories and Heroic Journeys",
+      "file": "inbox/大事件-Epic Background Music • Uplifting Cinematic Sound for Adventure Films, Victories and Heroic Journeys-iQpkb6SdBHM.mp3",
+      "status": "inbox",
+      "duplicateOf": null,
+      "sourceGroup": "major-story",
+      "rights": "unknown",
+      "licenseSignal": null,
+      "tags": [
+        "科技内容",
+        "史诗",
+        "发布会",
+        "电影感",
+        "冲击力"
+      ],
+      "mood": [
+        "宏大",
+        "胜利",
+        "紧张"
+      ],
+      "useCases": [
+        "重大发布",
+        "高潮",
+        "结尾",
+        "重点揭示"
+      ],
+      "energy": 5,
+      "bpm": null,
+      "vocal": "unknown",
+      "loopable": "unknown",
+      "confidence": 0.62,
+      "analysis": {
+        "pass": "filename-plus-technical",
+        "pending": [
+          "bpm",
+          "integrated-loudness",
+          "vocal-detection",
+          "loop-points",
+          "license-review"
+        ]
+      },
+      "bytes": 7333236,
+      "duration": 183.301,
+      "bitrate": 320,
+      "codec": "mp3",
+      "sampleRate": 44100,
+      "channels": 2,
+      "sha256": "7366aae2933d10d35c984dc5c1e9b09f5ebf805d15cf181982e289dd0d13f0c7",
+      "editorialProfiles": [
+        "major-announcement",
+        "cinematic-reveal"
+      ],
+      "editorialNotes": [
+        "适合重大产品发布、结论揭示和结尾抬升"
+      ],
+      "audio": {
+        "loudness": {
+          "integratedLufs": -9.21,
+          "truePeakDb": 0.42,
+          "loudnessRange": 7.4
+        },
+        "analyzedAt": "2026-12-17T01:27:07.403Z"
+      }
+    },
+    {
+      "id": "music-002",
+      "originalName": "大事件-Inspiring Background Music ｜ Cinematic Epic Music ｜ ROYALTY FREE Music by MUSIC4VIDEO-cvfVy_I5PrQ.mp3",
+      "title": "Inspiring Background Music  ·  Cinematic Epic Music  ·  ROYALTY FREE Music by MUSIC4VIDEO",
+      "file": "inbox/大事件-Inspiring Background Music ｜ Cinematic Epic Music ｜ ROYALTY FREE Music by MUSIC4VIDEO-cvfVy_I5PrQ.mp3",
+      "status": "inbox",
+      "duplicateOf": null,
+      "sourceGroup": "major-story",
+      "rights": "needs-verification",
+      "licenseSignal": "filename mentions royalty free",
+      "tags": [
+        "科技内容",
+        "史诗",
+        "发布会",
+        "电影感",
+        "冲击力",
+        "文件名含 Royalty Free 信号"
+      ],
+      "mood": [
+        "宏大",
+        "胜利",
+        "紧张"
+      ],
+      "useCases": [
+        "重大发布",
+        "高潮",
+        "结尾",
+        "重点揭示"
+      ],
+      "energy": 5,
+      "bpm": null,
+      "vocal": "unknown",
+      "loopable": "unknown",
+      "confidence": 0.62,
+      "analysis": {
+        "pass": "filename-plus-technical",
+        "pending": [
+          "bpm",
+          "integrated-loudness",
+          "vocal-detection",
+          "loop-points",
+          "license-review"
+        ]
+      },
+      "bytes": 6994689,
+      "duration": 174.838,
+      "bitrate": 320,
+      "codec": "mp3",
+      "sampleRate": 44100,
+      "channels": 2,
+      "sha256": "52eceb4c8225f934a7fd618634c0f85eca1312fee064449541c8f01e9de5ddfd",
+      "editorialProfiles": [
+        "major-announcement",
+        "cinematic-reveal"
+      ],
+      "editorialNotes": [
+        "适合重大产品发布、结论揭示和结尾抬升"
+      ],
+      "audio": {
+        "loudness": {
+          "integratedLufs": -10.51,
+          "truePeakDb": 0.26,
+          "loudnessRange": 11.5
+        },
+        "analyzedAt": "2026-12-17T01:27:11.269Z"
+      }
+    },
+    {
+      "id": "music-003",
+      "originalName": "大事件-ROYALTY FREE Epic Background Music ⧸ Cinematic Background Music Royalty Free by Music Planet-UzPBeLIZDxU.mp3",
+      "title": "ROYALTY FREE Epic Background Music ⧸ Cinematic Background Music Royalty Free by Music Planet",
+      "file": "inbox/大事件-ROYALTY FREE Epic Background Music ⧸ Cinematic Background Music Royalty Free by Music Planet-UzPBeLIZDxU.mp3",
+      "status": "inbox",
+      "duplicateOf": null,
+      "sourceGroup": "major-story",
+      "rights": "needs-verification",
+      "licenseSignal": "filename mentions royalty free",
+      "tags": [
+        "科技内容",
+        "史诗",
+        "发布会",
+        "电影感",
+        "冲击力",
+        "文件名含 Royalty Free 信号"
+      ],
+      "mood": [
+        "宏大",
+        "胜利",
+        "紧张"
+      ],
+      "useCases": [
+        "重大发布",
+        "高潮",
+        "结尾",
+        "重点揭示"
+      ],
+      "energy": 5,
+      "bpm": null,
+      "vocal": "unknown",
+      "loopable": "unknown",
+      "confidence": 0.62,
+      "analysis": {
+        "pass": "filename-plus-technical",
+        "pending": [
+          "bpm",
+          "integrated-loudness",
+          "vocal-detection",
+          "loop-points",
+          "license-review"
+        ]
+      },
+      "bytes": 5610199,
+      "duration": 140.225,
+      "bitrate": 320,
+      "codec": "mp3",
+      "sampleRate": 44100,
+      "channels": 2,
+      "sha256": "f9a71293aa86802649e225d561e99cd7271ba621a7091330f4d78e864ea911e4",
+      "editorialProfiles": [
+        "major-announcement",
+        "cinematic-reveal"
+      ],
+      "editorialNotes": [
+        "适合重大产品发布、结论揭示和结尾抬升"
+      ],
+      "audio": {
+        "loudness": {
+          "integratedLufs": -8.48,
+          "truePeakDb": 0.76,
+          "loudnessRange": 6.6
+        },
+        "analyzedAt": "2026-12-17T01:27:14.369Z"
+      }
+    },
+    {
+      "id": "music-004",
+      "originalName": "大事件-ROYALTY FREE Epic Victory Music Royalty Free Instrumental Music ｜ The Victory by MUSIC4VIDEO-5JeU0pYk0dg.mp3",
+      "title": "ROYALTY FREE Epic Victory Music Royalty Free Instrumental Music  ·  The Victory by MUSIC4VIDEO",
+      "file": "inbox/大事件-ROYALTY FREE Epic Victory Music Royalty Free Instrumental Music ｜ The Victory by MUSIC4VIDEO-5JeU0pYk0dg.mp3",
+      "status": "inbox",
+      "duplicateOf": null,
+      "sourceGroup": "major-story",
+      "rights": "needs-verification",
+      "licenseSignal": "filename mentions royalty free",
+      "tags": [
+        "科技内容",
+        "史诗",
+        "发布会",
+        "电影感",
+        "冲击力",
+        "文件名含 Royalty Free 信号"
+      ],
+      "mood": [
+        "宏大",
+        "胜利",
+        "紧张"
+      ],
+      "useCases": [
+        "重大发布",
+        "高潮",
+        "结尾",
+        "重点揭示"
+      ],
+      "energy": 5,
+      "bpm": null,
+      "vocal": "unknown",
+      "loopable": "unknown",
+      "confidence": 0.62,
+      "analysis": {
+        "pass": "filename-plus-technical",
+        "pending": [
+          "bpm",
+          "integrated-loudness",
+          "vocal-detection",
+          "loop-points",
+          "license-review"
+        ]
+      },
+      "bytes": 5650950,
+      "duration": 141.244,
+      "bitrate": 320,
+      "codec": "mp3",
+      "sampleRate": 44100,
+      "channels": 2,
+      "sha256": "a183526111e1f91f38cd8a0b89b2243606061f3c5f292598d171326aa86436e5",
+      "editorialProfiles": [
+        "major-announcement",
+        "cinematic-reveal"
+      ],
+      "editorialNotes": [
+        "适合重大产品发布、结论揭示和结尾抬升"
+      ],
+      "audio": {
+        "loudness": {
+          "integratedLufs": -9.08,
+          "truePeakDb": 0.13,
+          "loudnessRange": 8.6
+        },
+        "analyzedAt": "2026-12-17T01:27:17.491Z"
+      }
+    },
+    {
+      "id": "music-036",
+      "originalName": "电影电子环境.mp3",
+      "title": "电影电子环境",
+      "rights": "unknown",
+      "licenseSignal": null,
+      "confidence": 0.62,
+      "bpm": null,
+      "vocal": "unknown",
+      "loopable": "unknown",
+      "analysis": {
+        "pass": "filename-plus-technical",
+        "pending": [
+          "bpm",
+          "vocal-detection",
+          "loop-points",
+          "license-review"
+        ]
+      },
+      "editorialProfiles": [
+        "calm-tech-story",
+        "product-explainer"
+      ],
+      "tags": [
+        "科技内容",
+        "科技氛围"
+      ],
+      "mood": [
+        "未来感",
+        "克制"
+      ],
+      "useCases": [
+        "产品介绍",
+        "功能演示"
+      ],
+      "energy": 3,
+      "bytes": 5446052,
+      "duration": 136.124,
+      "bitrate": 320,
+      "codec": "mp3",
+      "sampleRate": 44100,
+      "channels": 2,
+      "file": "inbox/电影电子环境.mp3",
+      "sha256": "70a1f87b715e6f21765c3e6708b742ac302324766a01d3b405b793a3819388ac",
+      "status": "inbox",
+      "duplicateOf": null
+    },
+    {
+      "id": "music-037",
+      "originalName": "法国区的味道.mp3",
+      "title": "法国区的味道",
+      "rights": "unknown",
+      "licenseSignal": null,
+      "confidence": 0.62,
+      "bpm": null,
+      "vocal": "unknown",
+      "loopable": "unknown",
+      "analysis": {
+        "pass": "filename-plus-technical",
+        "pending": [
+          "bpm",
+          "vocal-detection",
+          "loop-points",
+          "license-review"
+        ]
+      },
+      "editorialProfiles": [
+        "playful-social",
+        "groove-driven",
+        "short-form-hook"
+      ],
+      "tags": [
+        "科技内容",
+        "律动",
+        "个性"
+      ],
+      "mood": [
+        "轻松",
+        "俏皮"
+      ],
+      "useCases": [
+        "开头钩子",
+        "转场"
+      ],
+      "energy": 4,
+      "bytes": 4624777,
+      "duration": 115.592,
+      "bitrate": 320,
+      "codec": "mp3",
+      "sampleRate": 44100,
+      "channels": 2,
+      "file": "inbox/法国区的味道.mp3",
+      "sha256": "ad226af442e35e30ea7f92d770d4f8f78f101b70201e89a6cc31cd5205d0d365",
+      "status": "inbox",
+      "duplicateOf": null
+    },
+    {
+      "id": "music-038",
+      "originalName": "航空公司.mp3",
+      "title": "航空公司",
+      "rights": "unknown",
+      "licenseSignal": null,
+      "confidence": 0.62,
+      "bpm": null,
+      "vocal": "unknown",
+      "loopable": "unknown",
+      "analysis": {
+        "pass": "filename-plus-technical",
+        "pending": [
+          "bpm",
+          "vocal-detection",
+          "loop-points",
+          "license-review"
+        ]
+      },
+      "editorialProfiles": [
+        "calm-tech-story",
+        "product-explainer"
+      ],
+      "tags": [
+        "科技内容",
+        "科技氛围"
+      ],
+      "mood": [
+        "未来感",
+        "克制"
+      ],
+      "useCases": [
+        "产品介绍",
+        "功能演示"
+      ],
+      "energy": 3,
+      "bytes": 6032474,
+      "duration": 150.779,
+      "bitrate": 320,
+      "codec": "mp3",
+      "sampleRate": 44100,
+      "channels": 2,
+      "file": "inbox/航空公司.mp3",
+      "sha256": "575b484f5b814636e28904f6332b5ac014e2fe0332e9b4a2d7698a10a5308e88",
+      "status": "inbox",
+      "duplicateOf": null
+    },
+    {
+      "id": "music-039",
+      "originalName": "黑键摇滚4.mp3",
+      "title": "黑键摇滚4",
+      "rights": "unknown",
+      "licenseSignal": null,
+      "confidence": 0.62,
+      "bpm": null,
+      "vocal": "unknown",
+      "loopable": "unknown",
+      "analysis": {
+        "pass": "filename-plus-technical",
+        "pending": [
+          "bpm",
+          "vocal-detection",
+          "loop-points",
+          "license-review"
+        ]
+      },
+      "editorialProfiles": [
+        "playful-social",
+        "groove-driven",
+        "short-form-hook"
+      ],
+      "tags": [
+        "科技内容",
+        "律动",
+        "个性"
+      ],
+      "mood": [
+        "轻松",
+        "俏皮"
+      ],
+      "useCases": [
+        "开头钩子",
+        "转场"
+      ],
+      "energy": 4,
+      "bytes": 7123368,
+      "duration": 178.051,
+      "bitrate": 320,
+      "codec": "mp3",
+      "sampleRate": 44100,
+      "channels": 2,
+      "file": "inbox/黑键摇滚4.mp3",
+      "sha256": "8dd6c3adaf9a6b1229b7af3f15743538523ae56c533d0cf94b3651bf576cc188",
+      "status": "inbox",
+      "duplicateOf": null
+    },
+    {
+      "id": "music-040",
+      "originalName": "黑匣子05.mp3",
+      "title": "黑匣子05",
+      "rights": "unknown",
+      "licenseSignal": null,
+      "confidence": 0.62,
+      "bpm": null,
+      "vocal": "unknown",
+      "loopable": "unknown",
+      "analysis": {
+        "pass": "filename-plus-technical",
+        "pending": [
+          "bpm",
+          "vocal-detection",
+          "loop-points",
+          "license-review"
+        ]
+      },
+      "editorialProfiles": [
+        "calm-tech-story",
+        "product-explainer",
+        "cinematic-reveal",
+        "major-announcement"
+      ],
+      "tags": [
+        "科技内容",
+        "科技氛围"
+      ],
+      "mood": [
+        "未来感",
+        "克制"
+      ],
+      "useCases": [
+        "产品介绍",
+        "功能演示"
+      ],
+      "energy": 3,
+      "bytes": 1314619,
+      "duration": 32.836,
+      "bitrate": 320,
+      "codec": "mp3",
+      "sampleRate": 44100,
+      "channels": 2,
+      "file": "inbox/黑匣子05.mp3",
+      "sha256": "7c4d7ff90020763e690a2addc8a5765680334ab26a2aab03fb4aa1e4975379e5",
+      "status": "inbox",
+      "duplicateOf": null
+    },
+    {
+      "id": "music-041",
+      "originalName": "很高兴来到这里.mp3",
+      "title": "很高兴来到这里",
+      "rights": "unknown",
+      "licenseSignal": null,
+      "confidence": 0.62,
+      "bpm": null,
+      "vocal": "unknown",
+      "loopable": "unknown",
+      "analysis": {
+        "pass": "filename-plus-technical",
+        "pending": [
+          "bpm",
+          "vocal-detection",
+          "loop-points",
+          "license-review"
+        ]
+      },
+      "editorialProfiles": [
+        "calm-tech-story",
+        "product-explainer"
+      ],
+      "tags": [
+        "科技内容",
+        "明亮",
+        "激励"
+      ],
+      "mood": [
+        "积极",
+        "轻盈"
+      ],
+      "useCases": [
+        "开场",
+        "产品故事"
+      ],
+      "energy": 3,
+      "bytes": 3038701,
+      "duration": 75.938,
+      "bitrate": 320,
+      "codec": "mp3",
+      "sampleRate": 44100,
+      "channels": 2,
+      "file": "inbox/很高兴来到这里.mp3",
+      "sha256": "5920b6359e3b26f80e958d29e288fc4087e778e72831a63a062917a74e0b3346",
+      "status": "inbox",
+      "duplicateOf": null
+    },
+    {
+      "id": "music-042",
+      "originalName": "辉煌的视野.mp3",
+      "title": "辉煌的视野",
+      "rights": "unknown",
+      "licenseSignal": null,
+      "confidence": 0.62,
+      "bpm": null,
+      "vocal": "unknown",
+      "loopable": "unknown",
+      "analysis": {
+        "pass": "filename-plus-technical",
+        "pending": [
+          "bpm",
+          "vocal-detection",
+          "loop-points",
+          "license-review"
+        ]
+      },
+      "editorialProfiles": [
+        "calm-tech-story",
+        "product-explainer"
+      ],
+      "tags": [
+        "科技内容",
+        "明亮",
+        "激励"
+      ],
+      "mood": [
+        "积极",
+        "轻盈"
+      ],
+      "useCases": [
+        "开场",
+        "产品故事"
+      ],
+      "energy": 3,
+      "bytes": 5924849,
+      "duration": 148.088,
+      "bitrate": 320,
+      "codec": "mp3",
+      "sampleRate": 44100,
+      "channels": 2,
+      "file": "inbox/辉煌的视野.mp3",
+      "sha256": "d184c0c99e738c7e3db79aa45c081bad89a9db5c349865ffe9455fee52326214",
+      "status": "inbox",
+      "duplicateOf": null
+    },
+    {
+      "id": "music-005",
+      "originalName": "事件盘点01-ROYALTY FREE Business Background Music ｜ Royalty Free Corporate Promo Music Background MUSIC4VIDEO-IibDkSDNL3Y.mp3",
+      "title": "ROYALTY FREE Business Background Music  ·  Royalty Free Corporate Promo Music Background MUSIC4VIDEO",
+      "file": "inbox/事件盘点01-ROYALTY FREE Business Background Music ｜ Royalty Free Corporate Promo Music Background MUSIC4VIDEO-IibDkSDNL3Y.mp3",
+      "status": "inbox",
+      "duplicateOf": null,
+      "sourceGroup": "event-roundup",
+      "rights": "needs-verification",
+      "licenseSignal": "filename mentions royalty free",
+      "tags": [
+        "科技内容",
+        "事件盘点",
+        "解释型",
+        "信息解释",
+        "文件名含 Royalty Free 信号"
+      ],
+      "mood": [
+        "清晰",
+        "稳步推进",
+        "可靠"
+      ],
+      "useCases": [
+        "事件盘点",
+        "连续口播",
+        "事实解释",
+        "产品介绍",
+        "功能演示"
+      ],
+      "energy": 3,
+      "bpm": null,
+      "vocal": "unknown",
+      "loopable": "unknown",
+      "confidence": 0.62,
+      "analysis": {
+        "pass": "filename-plus-technical",
+        "pending": [
+          "bpm",
+          "integrated-loudness",
+          "vocal-detection",
+          "loop-points",
+          "license-review"
+        ]
+      },
+      "bytes": 8307080,
+      "duration": 207.647,
+      "bitrate": 320,
+      "codec": "mp3",
+      "sampleRate": 44100,
+      "channels": 2,
+      "sha256": "13bf790f98ce12b468ee2092a3a41d96a6c00d74bf6d83ccc5f1aa742e3561c8",
+      "editorialProfiles": [
+        "finance-explainer",
+        "business-news",
+        "product-explainer"
+      ],
+      "editorialNotes": [
+        "偏小Lin说式的财经/商业解释语境，先试听确认是否适合连续口播"
+      ],
+      "audio": {
+        "loudness": {
+          "integratedLufs": -11.24,
+          "truePeakDb": 0.68,
+          "loudnessRange": 3.3
+        },
+        "analyzedAt": "2026-12-17T01:27:22.110Z"
+      }
+    },
+    {
+      "id": "music-006",
+      "originalName": "事件盘点02ROYALTY FREE Explainer Background Music ⧸ Explainer Royalty Free Music by MUSIC4VIDEO-4U5ayhdVYiw.mp3",
+      "title": "ROYALTY FREE Explainer Background Music ⧸ Explainer Royalty Free Music by MUSIC4VIDEO",
+      "file": "inbox/事件盘点02ROYALTY FREE Explainer Background Music ⧸ Explainer Royalty Free Music by MUSIC4VIDEO-4U5ayhdVYiw.mp3",
+      "status": "inbox",
+      "duplicateOf": null,
+      "sourceGroup": "event-roundup",
+      "rights": "needs-verification",
+      "licenseSignal": "filename mentions royalty free",
+      "tags": [
+        "科技内容",
+        "事件盘点",
+        "解释型",
+        "信息解释",
+        "文件名含 Royalty Free 信号"
+      ],
+      "mood": [
+        "清晰",
+        "稳步推进",
+        "可靠"
+      ],
+      "useCases": [
+        "事件盘点",
+        "连续口播",
+        "事实解释",
+        "产品介绍",
+        "功能演示"
+      ],
+      "energy": 3,
+      "bpm": null,
+      "vocal": "unknown",
+      "loopable": "unknown",
+      "confidence": 0.62,
+      "analysis": {
+        "pass": "filename-plus-technical",
+        "pending": [
+          "bpm",
+          "integrated-loudness",
+          "vocal-detection",
+          "loop-points",
+          "license-review"
+        ]
+      },
+      "bytes": 7330101,
+      "duration": 183.223,
+      "bitrate": 320,
+      "codec": "mp3",
+      "sampleRate": 44100,
+      "channels": 2,
+      "sha256": "11fbd42a483d5f341bc0a2ed0d2a56c19c4e06ca2590af1d55d4428bb6973d51",
+      "editorialProfiles": [
+        "finance-explainer",
+        "business-news",
+        "product-explainer"
+      ],
+      "editorialNotes": [
+        "偏小Lin说式的财经/商业解释语境，先试听确认是否适合连续口播"
+      ],
+      "audio": {
+        "loudness": {
+          "integratedLufs": -8.45,
+          "truePeakDb": 0.54,
+          "loudnessRange": 2.2
+        },
+        "analyzedAt": "2026-12-17T01:27:26.184Z"
+      }
+    },
+    {
+      "id": "music-007",
+      "originalName": "事件盘点03--ROYALTY FREE Explainer Music ｜ Tutorial Background Music Royalty Free by MUSIC4VIDEO-Pc5X4KcVQUM.mp3",
+      "title": "· ROYALTY FREE Explainer Music  ·  Tutorial Background Music Royalty Free by MUSIC4VIDEO",
+      "file": "inbox/事件盘点03--ROYALTY FREE Explainer Music ｜ Tutorial Background Music Royalty Free by MUSIC4VIDEO-Pc5X4KcVQUM.mp3",
+      "status": "inbox",
+      "duplicateOf": null,
+      "sourceGroup": "event-roundup",
+      "rights": "needs-verification",
+      "licenseSignal": "filename mentions royalty free",
+      "tags": [
+        "科技内容",
+        "事件盘点",
+        "解释型",
+        "信息解释",
+        "文件名含 Royalty Free 信号"
+      ],
+      "mood": [
+        "清晰",
+        "稳步推进",
+        "可靠"
+      ],
+      "useCases": [
+        "事件盘点",
+        "连续口播",
+        "事实解释",
+        "产品介绍",
+        "功能演示"
+      ],
+      "energy": 3,
+      "bpm": null,
+      "vocal": "unknown",
+      "loopable": "unknown",
+      "confidence": 0.62,
+      "analysis": {
+        "pass": "filename-plus-technical",
+        "pending": [
+          "bpm",
+          "integrated-loudness",
+          "vocal-detection",
+          "loop-points",
+          "license-review"
+        ]
+      },
+      "bytes": 7690591,
+      "duration": 192.235,
+      "bitrate": 320,
+      "codec": "mp3",
+      "sampleRate": 44100,
+      "channels": 2,
+      "sha256": "9354c825f2597055c8be9a107d54165981ba7b57b3d0d275a3b9ccd40af4c090",
+      "editorialProfiles": [
+        "finance-explainer",
+        "business-news",
+        "product-explainer"
+      ],
+      "editorialNotes": [
+        "偏小Lin说式的财经/商业解释语境，先试听确认是否适合连续口播"
+      ],
+      "audio": {
+        "loudness": {
+          "integratedLufs": -10.06,
+          "truePeakDb": 0.37,
+          "loudnessRange": 4.6
+        },
+        "analyzedAt": "2026-12-17T01:27:30.424Z"
+      }
+    },
+    {
+      "id": "music-008",
+      "originalName": "事件盘点04-Royalty Free Music - Uplifting Corporate ｜ Background Positive Upbeat Motivational Happy Real Estate-9HUzWj-sSWw.mp3",
+      "title": "Royalty Free Music · Uplifting Corporate  ·  Background Positive Upbeat Motivational Happy Real Estate",
+      "file": "inbox/事件盘点04-Royalty Free Music - Uplifting Corporate ｜ Background Positive Upbeat Motivational Happy Real Estate-9HUzWj-sSWw.mp3",
+      "status": "inbox",
+      "duplicateOf": null,
+      "sourceGroup": "event-roundup",
+      "rights": "needs-verification",
+      "licenseSignal": "filename mentions royalty free",
+      "tags": [
+        "科技内容",
+        "事件盘点",
+        "解释型",
+        "快节奏",
+        "信息解释",
+        "文件名含 Royalty Free 信号"
+      ],
+      "mood": [
+        "清晰",
+        "稳步推进",
+        "兴奋",
+        "可靠"
+      ],
+      "useCases": [
+        "事件盘点",
+        "连续口播",
+        "事实解释",
+        "快节奏口播",
+        "产品介绍",
+        "功能演示"
+      ],
+      "energy": 4,
+      "bpm": null,
+      "vocal": "unknown",
+      "loopable": "unknown",
+      "confidence": 0.62,
+      "analysis": {
+        "pass": "filename-plus-technical",
+        "pending": [
+          "bpm",
+          "integrated-loudness",
+          "vocal-detection",
+          "loop-points",
+          "license-review"
+        ]
+      },
+      "bytes": 5456599,
+      "duration": 136.385,
+      "bitrate": 320,
+      "codec": "mp3",
+      "sampleRate": 44100,
+      "channels": 2,
+      "sha256": "367ed9ccdb3b5a5c12c5f40c19767eaab50318249fa2957f64799800387132a0",
+      "editorialProfiles": [
+        "finance-explainer",
+        "business-news",
+        "product-explainer",
+        "short-form-hook"
+      ],
+      "editorialNotes": [
+        "偏小Lin说式的财经/商业解释语境，先试听确认是否适合连续口播"
+      ],
+      "audio": {
+        "loudness": {
+          "integratedLufs": -8.89,
+          "truePeakDb": 0.23,
+          "loudnessRange": 2.8
+        },
+        "analyzedAt": "2026-12-17T01:27:33.500Z"
+      }
+    },
+    {
+      "id": "music-009",
+      "originalName": "事件盘点05-ROYALTY FREE Business Background Music ｜ Corporate Promo Music ｜ Happy Motion by MUSIC4VIDEO-TboWOSW7qCI.mp3",
+      "title": "ROYALTY FREE Business Background Music  ·  Corporate Promo Music  ·  Happy Motion by MUSIC4VIDEO",
+      "file": "inbox/事件盘点05-ROYALTY FREE Business Background Music ｜ Corporate Promo Music ｜ Happy Motion by MUSIC4VIDEO-TboWOSW7qCI.mp3",
+      "status": "inbox",
+      "duplicateOf": null,
+      "sourceGroup": "event-roundup",
+      "rights": "needs-verification",
+      "licenseSignal": "filename mentions royalty free",
+      "tags": [
+        "科技内容",
+        "事件盘点",
+        "解释型",
+        "信息解释",
+        "文件名含 Royalty Free 信号"
+      ],
+      "mood": [
+        "清晰",
+        "稳步推进",
+        "可靠"
+      ],
+      "useCases": [
+        "事件盘点",
+        "连续口播",
+        "事实解释",
+        "产品介绍",
+        "功能演示"
+      ],
+      "energy": 3,
+      "bpm": null,
+      "vocal": "unknown",
+      "loopable": "unknown",
+      "confidence": 0.62,
+      "analysis": {
+        "pass": "filename-plus-technical",
+        "pending": [
+          "bpm",
+          "integrated-loudness",
+          "vocal-detection",
+          "loop-points",
+          "license-review"
+        ]
+      },
+      "bytes": 4004191,
+      "duration": 100.075,
+      "bitrate": 320,
+      "codec": "mp3",
+      "sampleRate": 44100,
+      "channels": 2,
+      "sha256": "6f8082546a9eed00d9507e1ee43ceb1ef21d71f6a8d49d1efd31ad2d81651ea9",
+      "editorialProfiles": [
+        "finance-explainer",
+        "business-news",
+        "product-explainer"
+      ],
+      "editorialNotes": [
+        "偏小Lin说式的财经/商业解释语境，先试听确认是否适合连续口播"
+      ],
+      "audio": {
+        "loudness": {
+          "integratedLufs": -9.71,
+          "truePeakDb": 0.36,
+          "loudnessRange": 6.4
+        },
+        "analyzedAt": "2026-12-17T01:27:35.720Z"
+      }
+    },
+    {
+      "id": "music-043",
+      "originalName": "Feel Good.mp3",
+      "title": "Feel Good",
+      "rights": "unknown",
+      "licenseSignal": null,
+      "confidence": 0.62,
+      "bpm": null,
+      "vocal": "unknown",
+      "loopable": "unknown",
+      "analysis": {
+        "pass": "filename-plus-technical",
+        "pending": [
+          "bpm",
+          "vocal-detection",
+          "loop-points",
+          "license-review"
+        ]
+      },
+      "editorialProfiles": [
+        "playful-social",
+        "groove-driven",
+        "short-form-hook"
+      ],
+      "tags": [
+        "科技内容",
+        "律动",
+        "个性"
+      ],
+      "mood": [
+        "轻松",
+        "俏皮"
+      ],
+      "useCases": [
+        "开头钩子",
+        "转场"
+      ],
+      "energy": 4,
+      "bytes": 2542939,
+      "duration": 158.642,
+      "bitrate": 128,
+      "codec": "mp3",
+      "sampleRate": 44100,
+      "channels": 2,
+      "file": "inbox/Feel Good.mp3",
+      "sha256": "da3bc0580cd9cd7e4f3ec8c7584d72dd3a7fb17b136aab3c9b07bc8f5dce4fdd",
+      "status": "inbox",
+      "duplicateOf": null
+    },
+    {
+      "id": "music-044",
+      "originalName": "Future Technology.mp3",
+      "title": "Future Technology",
+      "rights": "unknown",
+      "licenseSignal": null,
+      "confidence": 0.62,
+      "bpm": null,
+      "vocal": "unknown",
+      "loopable": "unknown",
+      "analysis": {
+        "pass": "filename-plus-technical",
+        "pending": [
+          "bpm",
+          "vocal-detection",
+          "loop-points",
+          "license-review"
+        ]
+      },
+      "editorialProfiles": [
+        "calm-tech-story",
+        "product-explainer"
+      ],
+      "tags": [
+        "科技内容",
+        "科技氛围"
+      ],
+      "mood": [
+        "未来感",
+        "克制"
+      ],
+      "useCases": [
+        "产品介绍",
+        "功能演示"
+      ],
+      "energy": 3,
+      "bytes": 5073168,
+      "duration": 125.048,
+      "bitrate": 325,
+      "codec": "mp3",
+      "sampleRate": 44100,
+      "channels": 2,
+      "file": "inbox/Future Technology.mp3",
+      "sha256": "25c373edf29461a179eee2701cf16fba200ac029703ec030b0ac05634b5ab906",
+      "status": "inbox",
+      "duplicateOf": null
+    },
+    {
+      "id": "music-010",
+      "originalName": "Github盘点01-Uplifting and Inspiring Background Music For Videos & Presentations-KK2smasHg6w.mp3",
+      "title": "Uplifting and Inspiring Background Music For Videos & Presentations",
+      "file": "inbox/Github盘点01-Uplifting and Inspiring Background Music For Videos & Presentations-KK2smasHg6w.mp3",
+      "status": "inbox",
+      "duplicateOf": null,
+      "sourceGroup": "github-ranking",
+      "rights": "unknown",
+      "licenseSignal": null,
+      "tags": [
+        "科技内容",
+        "榜单盘点",
+        "激励"
+      ],
+      "mood": [
+        "明亮",
+        "推进"
+      ],
+      "useCases": [
+        "GitHub 周榜",
+        "开场",
+        "产品盘点"
+      ],
+      "energy": 4,
+      "bpm": null,
+      "vocal": "unknown",
+      "loopable": "unknown",
+      "confidence": 0.62,
+      "analysis": {
+        "pass": "filename-plus-technical",
+        "pending": [
+          "bpm",
+          "integrated-loudness",
+          "vocal-detection",
+          "loop-points",
+          "license-review"
+        ]
+      },
+      "bytes": 5124321,
+      "duration": 128.078,
+      "bitrate": 320,
+      "codec": "mp3",
+      "sampleRate": 44100,
+      "channels": 2,
+      "sha256": "fbf1c3b920717d3dfcfe60b8bc4a2d1c608684de37eb91bc95b1f24233356d0b",
+      "editorialProfiles": [
+        "github-roundup"
+      ],
+      "editorialNotes": [
+        "适合快速信息密度和榜单推进"
+      ],
+      "audio": {
+        "loudness": {
+          "integratedLufs": -10.86,
+          "truePeakDb": 0.2,
+          "loudnessRange": 3.3
+        },
+        "analyzedAt": "2026-12-17T01:27:38.545Z"
+      }
+    },
+    {
+      "id": "music-045",
+      "originalName": "Inspirational Corporate.mp3",
+      "title": "Inspirational Corporate",
+      "rights": "unknown",
+      "licenseSignal": null,
+      "confidence": 0.62,
+      "bpm": null,
+      "vocal": "unknown",
+      "loopable": "unknown",
+      "analysis": {
+        "pass": "filename-plus-technical",
+        "pending": [
+          "bpm",
+          "vocal-detection",
+          "loop-points",
+          "license-review"
+        ]
+      },
+      "editorialProfiles": [
+        "calm-tech-story",
+        "product-explainer"
+      ],
+      "tags": [
+        "科技内容",
+        "明亮",
+        "激励",
+        "信息解释"
+      ],
+      "mood": [
+        "积极",
+        "轻盈",
+        "可靠"
+      ],
+      "useCases": [
+        "开场",
+        "产品故事",
+        "产品介绍",
+        "功能演示"
+      ],
+      "energy": 3,
+      "bytes": 5513070,
+      "duration": 136.046,
+      "bitrate": 324,
+      "codec": "mp3",
+      "sampleRate": 44100,
+      "channels": 2,
+      "file": "inbox/Inspirational Corporate.mp3",
+      "sha256": "0f118abc13ab24483b09b16e090ada78b0b26b7ce92f8df4a80cb50455a4d946",
+      "status": "inbox",
+      "duplicateOf": null
+    },
+    {
+      "id": "music-046",
+      "originalName": "Morning-Light.mp3",
+      "title": "Morning-Light",
+      "rights": "unknown",
+      "licenseSignal": null,
+      "confidence": 0.62,
+      "bpm": null,
+      "vocal": "unknown",
+      "loopable": "unknown",
+      "analysis": {
+        "pass": "filename-plus-technical",
+        "pending": [
+          "bpm",
+          "vocal-detection",
+          "loop-points",
+          "license-review"
+        ]
+      },
+      "editorialProfiles": [
+        "calm-tech-story",
+        "product-explainer"
+      ],
+      "tags": [
+        "科技内容",
+        "明亮",
+        "激励"
+      ],
+      "mood": [
+        "积极",
+        "轻盈"
+      ],
+      "useCases": [
+        "开场",
+        "产品故事"
+      ],
+      "energy": 3,
+      "bytes": 2049875,
+      "duration": 127.739,
+      "bitrate": 128,
+      "codec": "mp3",
+      "sampleRate": 44100,
+      "channels": 2,
+      "file": "inbox/Morning-Light.mp3",
+      "sha256": "aabdb9f76254a2b853eda571aa75946c124b4a1cdc8fdc4d89796b22df6ed794",
+      "status": "inbox",
+      "duplicateOf": null
+    },
+    {
+      "id": "music-011",
+      "originalName": "OpenCreator-Aware ｜ Forzisimo-O6hUrIX_luQ.mp3",
+      "title": "Aware  ·  Forzisimo",
+      "file": "inbox/OpenCreator-Aware ｜ Forzisimo-O6hUrIX_luQ.mp3",
+      "status": "inbox",
+      "duplicateOf": null,
+      "sourceGroup": "opencreator-import",
+      "rights": "unknown",
+      "licenseSignal": null,
+      "tags": [
+        "科技内容"
+      ],
+      "mood": [
+        "待试听"
+      ],
+      "useCases": [
+        "待试听"
+      ],
+      "energy": 3,
+      "bpm": null,
+      "vocal": "unknown",
+      "loopable": "unknown",
+      "confidence": 0.62,
+      "analysis": {
+        "pass": "filename-plus-technical",
+        "pending": [
+          "bpm",
+          "integrated-loudness",
+          "vocal-detection",
+          "loop-points",
+          "license-review"
+        ]
+      },
+      "bytes": 7809709,
+      "duration": 195.213,
+      "bitrate": 320,
+      "codec": "mp3",
+      "sampleRate": 44100,
+      "channels": 2,
+      "sha256": "aa9414127a0ec00bc3a612d9e43d6ff9687417e538481d70dfb388dc831ca4db",
+      "editorialProfiles": [
+        "calm-tech-story",
+        "product-explainer"
+      ],
+      "editorialNotes": [
+        "偏克制、连续推进，适合产品故事和功能解释"
+      ],
+      "audio": {
+        "loudness": {
+          "integratedLufs": -12.24,
+          "truePeakDb": -0.41,
+          "loudnessRange": 10.5
+        },
+        "analyzedAt": "2026-12-17T01:27:42.873Z"
+      }
+    },
+    {
+      "id": "music-012",
+      "originalName": "OpenCreator-Counting the Days-Bg5aks9FH1o.mp3",
+      "title": "Counting the Days",
+      "file": "inbox/OpenCreator-Counting the Days-Bg5aks9FH1o.mp3",
+      "status": "inbox",
+      "duplicateOf": null,
+      "sourceGroup": "opencreator-import",
+      "rights": "unknown",
+      "licenseSignal": null,
+      "tags": [
+        "科技内容"
+      ],
+      "mood": [
+        "待试听"
+      ],
+      "useCases": [
+        "待试听"
+      ],
+      "energy": 3,
+      "bpm": null,
+      "vocal": "unknown",
+      "loopable": "unknown",
+      "confidence": 0.62,
+      "analysis": {
+        "pass": "filename-plus-technical",
+        "pending": [
+          "bpm",
+          "integrated-loudness",
+          "vocal-detection",
+          "loop-points",
+          "license-review"
+        ]
+      },
+      "bytes": 3776403,
+      "duration": 94.38,
+      "bitrate": 320,
+      "codec": "mp3",
+      "sampleRate": 44100,
+      "channels": 2,
+      "sha256": "b946dff850a93a6314b07154822b6a7d1eb86c7120c9082751222d30bd67fbd5",
+      "editorialProfiles": [
+        "calm-tech-story",
+        "product-explainer"
+      ],
+      "editorialNotes": [
+        "偏克制、连续推进，适合产品故事和功能解释"
+      ],
+      "audio": {
+        "loudness": {
+          "integratedLufs": -12.99,
+          "truePeakDb": 0.34,
+          "loudnessRange": 5.8
+        },
+        "analyzedAt": "2026-12-17T01:27:44.984Z"
+      }
+    },
+    {
+      "id": "music-013",
+      "originalName": "OpenCreator-Cushy - The Grinch (Royalty Free Music)-Y5owboup46U.mp3",
+      "title": "Cushy · The Grinch (Royalty Free Music)",
+      "file": "inbox/OpenCreator-Cushy - The Grinch (Royalty Free Music)-Y5owboup46U.mp3",
+      "status": "inbox",
+      "duplicateOf": null,
+      "sourceGroup": "opencreator-import",
+      "rights": "needs-verification",
+      "licenseSignal": "filename mentions royalty free",
+      "tags": [
+        "科技内容",
+        "文件名含 Royalty Free 信号"
+      ],
+      "mood": [
+        "待试听"
+      ],
+      "useCases": [
+        "待试听"
+      ],
+      "energy": 3,
+      "bpm": null,
+      "vocal": "unknown",
+      "loopable": "unknown",
+      "confidence": 0.62,
+      "analysis": {
+        "pass": "filename-plus-technical",
+        "pending": [
+          "bpm",
+          "integrated-loudness",
+          "vocal-detection",
+          "loop-points",
+          "license-review"
+        ]
+      },
+      "bytes": 6262215,
+      "duration": 156.526,
+      "bitrate": 320,
+      "codec": "mp3",
+      "sampleRate": 44100,
+      "channels": 2,
+      "sha256": "fbf1cc61ac10f9388af2344baeaf8440dbc3f1c21720582ee083d62b51638f63",
+      "editorialProfiles": [
+        "seasonal",
+        "playful-social"
+      ],
+      "editorialNotes": [
+        "节日氛围，适合特殊栏目或节庆内容"
+      ],
+      "audio": {
+        "loudness": {
+          "integratedLufs": -8.77,
+          "truePeakDb": 0.72,
+          "loudnessRange": 11.8
+        },
+        "analyzedAt": "2026-12-17T01:27:48.476Z"
+      }
+    },
+    {
+      "id": "music-014",
+      "originalName": "OpenCreator-Damma Beatz - Match My Vibe (Royalty Free Music)-5pU8_eb4mhM.mp3",
+      "title": "Damma Beatz · Match My Vibe (Royalty Free Music)",
+      "file": "inbox/OpenCreator-Damma Beatz - Match My Vibe (Royalty Free Music)-5pU8_eb4mhM.mp3",
+      "status": "inbox",
+      "duplicateOf": null,
+      "sourceGroup": "opencreator-import",
+      "rights": "needs-verification",
+      "licenseSignal": "filename mentions royalty free",
+      "tags": [
+        "科技内容",
+        "快节奏",
+        "文件名含 Royalty Free 信号"
+      ],
+      "mood": [
+        "兴奋"
+      ],
+      "useCases": [
+        "快节奏口播"
+      ],
+      "energy": 4,
+      "bpm": null,
+      "vocal": "unknown",
+      "loopable": "unknown",
+      "confidence": 0.62,
+      "analysis": {
+        "pass": "filename-plus-technical",
+        "pending": [
+          "bpm",
+          "integrated-loudness",
+          "vocal-detection",
+          "loop-points",
+          "license-review"
+        ]
+      },
+      "bytes": 6019799,
+      "duration": 150.465,
+      "bitrate": 320,
+      "codec": "mp3",
+      "sampleRate": 44100,
+      "channels": 2,
+      "sha256": "aa46031e48d7150300632cc4bd80f14470909296bcd30b7fab57f60d5d88cd65",
+      "editorialProfiles": [
+        "short-form-hook",
+        "groove-driven"
+      ],
+      "editorialNotes": [
+        "律动型，适合快节奏剪辑和轻松段落"
+      ],
+      "audio": {
+        "loudness": {
+          "integratedLufs": -7.9,
+          "truePeakDb": 0.55,
+          "loudnessRange": 3.1
+        },
+        "analyzedAt": "2026-12-17T01:27:51.804Z"
+      }
+    },
+    {
+      "id": "music-015",
+      "originalName": "OpenCreator-Dark Model - Judgment Day (Apocalyptic Violin Dubstep⧸Gothic⧸Classical Orchestral)-sXZ3b5o41K0.mp3",
+      "title": "Dark Model · Judgment Day (Apocalyptic Violin Dubstep⧸Gothic⧸Classical Orchestral)",
+      "file": "inbox/OpenCreator-Dark Model - Judgment Day (Apocalyptic Violin Dubstep⧸Gothic⧸Classical Orchestral)-sXZ3b5o41K0.mp3",
+      "status": "inbox",
+      "duplicateOf": null,
+      "sourceGroup": "opencreator-import",
+      "rights": "unknown",
+      "licenseSignal": null,
+      "tags": [
+        "科技内容",
+        "电影感",
+        "冲击力"
+      ],
+      "mood": [
+        "紧张"
+      ],
+      "useCases": [
+        "重点揭示"
+      ],
+      "energy": 5,
+      "bpm": null,
+      "vocal": "unknown",
+      "loopable": "unknown",
+      "confidence": 0.62,
+      "analysis": {
+        "pass": "filename-plus-technical",
+        "pending": [
+          "bpm",
+          "integrated-loudness",
+          "vocal-detection",
+          "loop-points",
+          "license-review"
+        ]
+      },
+      "bytes": 7788811,
+      "duration": 194.691,
+      "bitrate": 320,
+      "codec": "mp3",
+      "sampleRate": 44100,
+      "channels": 2,
+      "sha256": "bb3fdb9a47c16c9fb0364e5ceca83632e761e8af3fb4f09c5b52de1d9d282694",
+      "editorialProfiles": [
+        "cinematic-reveal",
+        "major-announcement"
+      ],
+      "editorialNotes": [
+        "偏紧张或史诗感，适合重点揭示，不建议全程压在人声下"
+      ],
+      "audio": {
+        "loudness": {
+          "integratedLufs": -6.32,
+          "truePeakDb": 1.91,
+          "loudnessRange": 10.1
+        },
+        "analyzedAt": "2026-12-17T01:27:56.124Z"
+      }
+    },
+    {
+      "id": "music-016",
+      "originalName": "OpenCreator-Dismantle-zIKS_U5lRL0.mp3",
+      "title": "Dismantle",
+      "file": "inbox/OpenCreator-Dismantle-zIKS_U5lRL0.mp3",
+      "status": "inbox",
+      "duplicateOf": null,
+      "sourceGroup": "opencreator-import",
+      "rights": "unknown",
+      "licenseSignal": null,
+      "tags": [
+        "科技内容",
+        "电影感",
+        "冲击力"
+      ],
+      "mood": [
+        "紧张"
+      ],
+      "useCases": [
+        "重点揭示"
+      ],
+      "energy": 5,
+      "bpm": null,
+      "vocal": "unknown",
+      "loopable": "unknown",
+      "confidence": 0.62,
+      "analysis": {
+        "pass": "filename-plus-technical",
+        "pending": [
+          "bpm",
+          "integrated-loudness",
+          "vocal-detection",
+          "loop-points",
+          "license-review"
+        ]
+      },
+      "bytes": 4626950,
+      "duration": 115.644,
+      "bitrate": 320,
+      "codec": "mp3",
+      "sampleRate": 44100,
+      "channels": 2,
+      "sha256": "5416585a849fbf4f3f05a6ae5426dffc3cbf5bdd9f3f4d185476578759a06b4a",
+      "editorialProfiles": [
+        "cinematic-reveal",
+        "major-announcement"
+      ],
+      "editorialNotes": [
+        "偏紧张或史诗感，适合重点揭示，不建议全程压在人声下"
+      ],
+      "audio": {
+        "loudness": {
+          "integratedLufs": -11.73,
+          "truePeakDb": -0.21,
+          "loudnessRange": 8.8
+        },
+        "analyzedAt": "2026-12-17T01:27:58.675Z"
+      }
+    },
+    {
+      "id": "music-017",
+      "originalName": "OpenCreator-Dresage x Hark Madley - Bass Brain (Official Audio) from iPad Air Commercial-5gi9k3fEi0E.mp3",
+      "title": "Dresage x Hark Madley · Bass Brain (Official Audio) from iPad Air Commercial",
+      "file": "inbox/OpenCreator-Dresage x Hark Madley - Bass Brain (Official Audio) from iPad Air Commercial-5gi9k3fEi0E.mp3",
+      "status": "inbox",
+      "duplicateOf": null,
+      "sourceGroup": "opencreator-import",
+      "rights": "unknown",
+      "licenseSignal": null,
+      "tags": [
+        "科技内容",
+        "快节奏",
+        "可能含人声"
+      ],
+      "mood": [
+        "兴奋"
+      ],
+      "useCases": [
+        "快节奏口播"
+      ],
+      "energy": 4,
+      "bpm": null,
+      "vocal": "possible",
+      "loopable": "unknown",
+      "confidence": 0.62,
+      "analysis": {
+        "pass": "filename-plus-technical",
+        "pending": [
+          "bpm",
+          "integrated-loudness",
+          "vocal-detection",
+          "loop-points",
+          "license-review"
+        ]
+      },
+      "bytes": 5857840,
+      "duration": 146.416,
+      "bitrate": 320,
+      "codec": "mp3",
+      "sampleRate": 44100,
+      "channels": 2,
+      "sha256": "b0c26aadee3322f32bd2022b18a1158fa6f63dcdc4a13760e2c92bc11f4c0416",
+      "editorialProfiles": [
+        "short-form-hook",
+        "apple-product-ad",
+        "premium-product-film"
+      ],
+      "editorialNotes": [
+        "文件名明确提到 iPad Air Commercial，作为苹果产品广告感参考，不代表当前拥有商用授权"
+      ],
+      "audio": {
+        "loudness": {
+          "integratedLufs": -8.31,
+          "truePeakDb": 0.57,
+          "loudnessRange": 7.8
+        },
+        "analyzedAt": "2026-12-17T01:28:01.922Z"
+      }
+    },
+    {
+      "id": "music-018",
+      "originalName": "OpenCreator-Duke Herrington - Unbound Spirit (Royalty Free Music)-6qg4Q-acfNc.mp3",
+      "title": "Duke Herrington · Unbound Spirit (Royalty Free Music)",
+      "file": "inbox/OpenCreator-Duke Herrington - Unbound Spirit (Royalty Free Music)-6qg4Q-acfNc.mp3",
+      "status": "inbox",
+      "duplicateOf": null,
+      "sourceGroup": "opencreator-import",
+      "rights": "needs-verification",
+      "licenseSignal": "filename mentions royalty free",
+      "tags": [
+        "科技内容",
+        "文件名含 Royalty Free 信号"
+      ],
+      "mood": [
+        "待试听"
+      ],
+      "useCases": [
+        "待试听"
+      ],
+      "energy": 3,
+      "bpm": null,
+      "vocal": "unknown",
+      "loopable": "unknown",
+      "confidence": 0.62,
+      "analysis": {
+        "pass": "filename-plus-technical",
+        "pending": [
+          "bpm",
+          "integrated-loudness",
+          "vocal-detection",
+          "loop-points",
+          "license-review"
+        ]
+      },
+      "bytes": 6029203,
+      "duration": 150.7,
+      "bitrate": 320,
+      "codec": "mp3",
+      "sampleRate": 44100,
+      "channels": 2,
+      "sha256": "62a35229a3dfe24fb9c172f83cc6a0087c0a622cd5256c9a7bfb56afae9cc3de",
+      "editorialProfiles": [
+        "calm-tech-story",
+        "product-explainer"
+      ],
+      "editorialNotes": [
+        "偏克制、连续推进，适合产品故事和功能解释"
+      ],
+      "audio": {
+        "loudness": {
+          "integratedLufs": -13.14,
+          "truePeakDb": 0.11,
+          "loudnessRange": 16.2
+        },
+        "analyzedAt": "2026-12-17T01:28:05.260Z"
+      }
+    },
+    {
+      "id": "music-019",
+      "originalName": "OpenCreator-El Chombo, Dancing Green Alien - Dame Tu Cosita feat. Cutty Ranks (Official Video)-FzG4uDgje3M.mp3",
+      "title": "El Chombo, Dancing Green Alien · Dame Tu Cosita feat. Cutty Ranks (Official Video)",
+      "file": "inbox/OpenCreator-El Chombo, Dancing Green Alien - Dame Tu Cosita feat. Cutty Ranks (Official Video)-FzG4uDgje3M.mp3",
+      "status": "inbox",
+      "duplicateOf": null,
+      "sourceGroup": "opencreator-import",
+      "rights": "unknown",
+      "licenseSignal": null,
+      "tags": [
+        "科技内容",
+        "可能含人声"
+      ],
+      "mood": [
+        "待试听"
+      ],
+      "useCases": [
+        "待试听"
+      ],
+      "energy": 3,
+      "bpm": null,
+      "vocal": "possible",
+      "loopable": "unknown",
+      "confidence": 0.62,
+      "analysis": {
+        "pass": "filename-plus-technical",
+        "pending": [
+          "bpm",
+          "integrated-loudness",
+          "vocal-detection",
+          "loop-points",
+          "license-review"
+        ]
+      },
+      "bytes": 6087717,
+      "duration": 152.163,
+      "bitrate": 320,
+      "codec": "mp3",
+      "sampleRate": 44100,
+      "channels": 2,
+      "sha256": "9b1005918ca96c9cacbb348adef0eeb85ce1e167bbb6f518993e2de6c32dffbc",
+      "editorialProfiles": [
+        "short-form-hook",
+        "playful-social"
+      ],
+      "editorialNotes": [
+        "个性和律动较强，适合开头钩子或转场，需重点确认版权"
+      ],
+      "audio": {
+        "loudness": {
+          "integratedLufs": -9.44,
+          "truePeakDb": 0.67,
+          "loudnessRange": 2.1
+        },
+        "analyzedAt": "2026-12-17T01:28:08.655Z"
+      }
+    },
+    {
+      "id": "music-020",
+      "originalName": "OpenCreator-Flirting With June-3dyK9mjf_4g.mp3",
+      "title": "Flirting With June",
+      "file": "inbox/OpenCreator-Flirting With June-3dyK9mjf_4g.mp3",
+      "status": "inbox",
+      "duplicateOf": null,
+      "sourceGroup": "opencreator-import",
+      "rights": "unknown",
+      "licenseSignal": null,
+      "tags": [
+        "科技内容"
+      ],
+      "mood": [
+        "待试听"
+      ],
+      "useCases": [
+        "待试听"
+      ],
+      "energy": 3,
+      "bpm": null,
+      "vocal": "unknown",
+      "loopable": "unknown",
+      "confidence": 0.62,
+      "analysis": {
+        "pass": "filename-plus-technical",
+        "pending": [
+          "bpm",
+          "integrated-loudness",
+          "vocal-detection",
+          "loop-points",
+          "license-review"
+        ]
+      },
+      "bytes": 6672860,
+      "duration": 166.792,
+      "bitrate": 320,
+      "codec": "mp3",
+      "sampleRate": 44100,
+      "channels": 2,
+      "sha256": "ea3e42716bb9fd4efb7f7d87a20e924df1a901671b99724212fc300ff04566d7",
+      "editorialProfiles": [
+        "calm-tech-story",
+        "product-explainer"
+      ],
+      "editorialNotes": [
+        "偏克制、连续推进，适合产品故事和功能解释"
+      ],
+      "audio": {
+        "loudness": {
+          "integratedLufs": -9.32,
+          "truePeakDb": 1.54,
+          "loudnessRange": 4.7
+        },
+        "analyzedAt": "2026-12-17T01:28:12.367Z"
+      }
+    },
+    {
+      "id": "music-021",
+      "originalName": "OpenCreator-Holding Court ｜ Dramatic Violin Epic Music-Uyy4tiIrhZQ.mp3",
+      "title": "Holding Court  ·  Dramatic Violin Epic Music",
+      "file": "inbox/OpenCreator-Holding Court ｜ Dramatic Violin Epic Music-Uyy4tiIrhZQ.mp3",
+      "status": "inbox",
+      "duplicateOf": null,
+      "sourceGroup": "opencreator-import",
+      "rights": "unknown",
+      "licenseSignal": null,
+      "tags": [
+        "科技内容",
+        "电影感",
+        "冲击力"
+      ],
+      "mood": [
+        "紧张"
+      ],
+      "useCases": [
+        "重点揭示"
+      ],
+      "energy": 5,
+      "bpm": null,
+      "vocal": "unknown",
+      "loopable": "unknown",
+      "confidence": 0.62,
+      "analysis": {
+        "pass": "filename-plus-technical",
+        "pending": [
+          "bpm",
+          "integrated-loudness",
+          "vocal-detection",
+          "loop-points",
+          "license-review"
+        ]
+      },
+      "bytes": 4973856,
+      "duration": 124.317,
+      "bitrate": 320,
+      "codec": "mp3",
+      "sampleRate": 44100,
+      "channels": 2,
+      "sha256": "c4d7c5fc3819efae63d878cbcae1ee199c3a454eaaea8674d301a373661ee345",
+      "editorialProfiles": [
+        "cinematic-reveal",
+        "major-announcement"
+      ],
+      "editorialNotes": [
+        "偏紧张或史诗感，适合重点揭示，不建议全程压在人声下"
+      ],
+      "audio": {
+        "loudness": {
+          "integratedLufs": -8.48,
+          "truePeakDb": 1.77,
+          "loudnessRange": 14.1
+        },
+        "analyzedAt": "2026-12-17T01:28:15.128Z"
+      }
+    },
+    {
+      "id": "music-022",
+      "originalName": "OpenCreator-Jules Gaia - Break Fast (Royalty Free Music)-1WSXb3ydpwA.mp3",
+      "title": "Jules Gaia · Break Fast (Royalty Free Music)",
+      "file": "inbox/OpenCreator-Jules Gaia - Break Fast (Royalty Free Music)-1WSXb3ydpwA.mp3",
+      "status": "inbox",
+      "duplicateOf": null,
+      "sourceGroup": "opencreator-import",
+      "rights": "needs-verification",
+      "licenseSignal": "filename mentions royalty free",
+      "tags": [
+        "科技内容",
+        "快节奏",
+        "文件名含 Royalty Free 信号"
+      ],
+      "mood": [
+        "兴奋"
+      ],
+      "useCases": [
+        "快节奏口播"
+      ],
+      "energy": 4,
+      "bpm": null,
+      "vocal": "unknown",
+      "loopable": "unknown",
+      "confidence": 0.62,
+      "analysis": {
+        "pass": "filename-plus-technical",
+        "pending": [
+          "bpm",
+          "integrated-loudness",
+          "vocal-detection",
+          "loop-points",
+          "license-review"
+        ]
+      },
+      "bytes": 5631097,
+      "duration": 140.748,
+      "bitrate": 320,
+      "codec": "mp3",
+      "sampleRate": 44100,
+      "channels": 2,
+      "sha256": "cd7d72e8a5e8d92d3814944832ac5a23dd4447942d1f54a86127b38bcaaa4e32",
+      "editorialProfiles": [
+        "short-form-hook",
+        "groove-driven"
+      ],
+      "editorialNotes": [
+        "律动型，适合快节奏剪辑和轻松段落"
+      ],
+      "audio": {
+        "loudness": {
+          "integratedLufs": -9.28,
+          "truePeakDb": 0.42,
+          "loudnessRange": 6.2
+        },
+        "analyzedAt": "2026-12-17T01:28:18.245Z"
+      }
+    },
+    {
+      "id": "music-023",
+      "originalName": "OpenCreator-Mary Riddle - Bulls (Royalty Free Music)-TVsjXYfxbwI.mp3",
+      "title": "Mary Riddle · Bulls (Royalty Free Music)",
+      "file": "inbox/OpenCreator-Mary Riddle - Bulls (Royalty Free Music)-TVsjXYfxbwI.mp3",
+      "status": "inbox",
+      "duplicateOf": null,
+      "sourceGroup": "opencreator-import",
+      "rights": "needs-verification",
+      "licenseSignal": "filename mentions royalty free",
+      "tags": [
+        "科技内容",
+        "文件名含 Royalty Free 信号"
+      ],
+      "mood": [
+        "待试听"
+      ],
+      "useCases": [
+        "待试听"
+      ],
+      "energy": 3,
+      "bpm": null,
+      "vocal": "unknown",
+      "loopable": "unknown",
+      "confidence": 0.62,
+      "analysis": {
+        "pass": "filename-plus-technical",
+        "pending": [
+          "bpm",
+          "integrated-loudness",
+          "vocal-detection",
+          "loop-points",
+          "license-review"
+        ]
+      },
+      "bytes": 5355244,
+      "duration": 133.851,
+      "bitrate": 320,
+      "codec": "mp3",
+      "sampleRate": 44100,
+      "channels": 2,
+      "sha256": "e1c4c363b24fbef8de0d527b47b4f4865fa4c62e86be86936ddf5ba8de1963d9",
+      "editorialProfiles": [
+        "groove-driven",
+        "short-form-hook"
+      ],
+      "editorialNotes": [
+        "律动型，适合快节奏剪辑和轻松段落"
+      ],
+      "audio": {
+        "loudness": {
+          "integratedLufs": -12.25,
+          "truePeakDb": 1.33,
+          "loudnessRange": 9.3
+        },
+        "analyzedAt": "2026-12-17T01:28:21.224Z"
+      }
+    },
+    {
+      "id": "music-024",
+      "originalName": "OpenCreator-Portugal. The Man - Feel It Still (Lyrics)-_WeAbbw8y08.mp3",
+      "title": "Portugal. The Man · Feel It Still (Lyrics)",
+      "file": "inbox/OpenCreator-Portugal. The Man - Feel It Still (Lyrics)-_WeAbbw8y08.mp3",
+      "status": "inbox",
+      "duplicateOf": null,
+      "sourceGroup": "opencreator-import",
+      "rights": "unknown",
+      "licenseSignal": null,
+      "tags": [
+        "科技内容",
+        "可能含人声"
+      ],
+      "mood": [
+        "待试听"
+      ],
+      "useCases": [
+        "待试听"
+      ],
+      "energy": 3,
+      "bpm": null,
+      "vocal": "possible",
+      "loopable": "unknown",
+      "confidence": 0.62,
+      "analysis": {
+        "pass": "filename-plus-technical",
+        "pending": [
+          "bpm",
+          "integrated-loudness",
+          "vocal-detection",
+          "loop-points",
+          "license-review"
+        ]
+      },
+      "bytes": 6413725,
+      "duration": 160.313,
+      "bitrate": 320,
+      "codec": "mp3",
+      "sampleRate": 44100,
+      "channels": 2,
+      "sha256": "1a68d4d1b7ee8b723e310bc60274f61fef02d72bda9457aedafe214461139be1",
+      "editorialProfiles": [
+        "short-form-hook",
+        "playful-social"
+      ],
+      "editorialNotes": [
+        "个性和律动较强，适合开头钩子或转场，需重点确认版权"
+      ],
+      "audio": {
+        "loudness": {
+          "integratedLufs": -9.2,
+          "truePeakDb": 0.63,
+          "loudnessRange": 5.6
+        },
+        "analyzedAt": "2026-12-17T01:28:24.788Z"
+      }
+    },
+    {
+      "id": "music-025",
+      "originalName": "OpenCreator-Quartetra ｜ Dramatic Violin Epic Music ｜ by Audiomachine-mVBsA05PK7k.mp3",
+      "title": "Quartetra  ·  Dramatic Violin Epic Music  ·  by Audiomachine",
+      "file": "inbox/OpenCreator-Quartetra ｜ Dramatic Violin Epic Music ｜ by Audiomachine-mVBsA05PK7k.mp3",
+      "status": "inbox",
+      "duplicateOf": null,
+      "sourceGroup": "opencreator-import",
+      "rights": "unknown",
+      "licenseSignal": null,
+      "tags": [
+        "科技内容",
+        "电影感",
+        "冲击力"
+      ],
+      "mood": [
+        "紧张"
+      ],
+      "useCases": [
+        "重点揭示"
+      ],
+      "energy": 5,
+      "bpm": null,
+      "vocal": "unknown",
+      "loopable": "unknown",
+      "confidence": 0.62,
+      "analysis": {
+        "pass": "filename-plus-technical",
+        "pending": [
+          "bpm",
+          "integrated-loudness",
+          "vocal-detection",
+          "loop-points",
+          "license-review"
+        ]
+      },
+      "bytes": 49111391,
+      "duration": 1227.755,
+      "bitrate": 320,
+      "codec": "mp3",
+      "sampleRate": 44100,
+      "channels": 2,
+      "sha256": "0b5fa124c6f7ea64ed155d8140bc4eda4104d9f4c7a15c93384ae497a7860075",
+      "editorialProfiles": [
+        "cinematic-reveal",
+        "major-announcement"
+      ],
+      "editorialNotes": [
+        "偏紧张或史诗感，适合重点揭示，不建议全程压在人声下"
+      ],
+      "audio": {
+        "loudness": {
+          "integratedLufs": -7.6,
+          "truePeakDb": 2.77,
+          "loudnessRange": 8.2
+        },
+        "analyzedAt": "2026-12-17T01:28:52.085Z"
+      }
+    },
+    {
+      "id": "music-026",
+      "originalName": "OpenCreator-Reflection of Our Instant-e2BfJDW0r68.mp3",
+      "title": "Reflection of Our Instant",
+      "file": "inbox/OpenCreator-Reflection of Our Instant-e2BfJDW0r68.mp3",
+      "status": "inbox",
+      "duplicateOf": null,
+      "sourceGroup": "opencreator-import",
+      "rights": "unknown",
+      "licenseSignal": null,
+      "tags": [
+        "科技内容"
+      ],
+      "mood": [
+        "待试听"
+      ],
+      "useCases": [
+        "待试听"
+      ],
+      "energy": 3,
+      "bpm": null,
+      "vocal": "unknown",
+      "loopable": "unknown",
+      "confidence": 0.62,
+      "analysis": {
+        "pass": "filename-plus-technical",
+        "pending": [
+          "bpm",
+          "integrated-loudness",
+          "vocal-detection",
+          "loop-points",
+          "license-review"
+        ]
+      },
+      "bytes": 5415848,
+      "duration": 135.367,
+      "bitrate": 320,
+      "codec": "mp3",
+      "sampleRate": 44100,
+      "channels": 2,
+      "sha256": "f343b8d17feaf95485e65072dbdf0a964c855f0c9a3918057ce8fa3e63948835",
+      "editorialProfiles": [
+        "calm-tech-story",
+        "product-explainer"
+      ],
+      "editorialNotes": [
+        "偏克制、连续推进，适合产品故事和功能解释"
+      ],
+      "audio": {
+        "loudness": {
+          "integratedLufs": -13.51,
+          "truePeakDb": 0.13,
+          "loudnessRange": 7.3
+        },
+        "analyzedAt": "2026-12-17T01:28:55.082Z"
+      }
+    },
+    {
+      "id": "music-027",
+      "originalName": "OpenCreator-Rescue Mission-KHT0XyH24XI.mp3",
+      "title": "Rescue Mission",
+      "file": "inbox/OpenCreator-Rescue Mission-KHT0XyH24XI.mp3",
+      "status": "inbox",
+      "duplicateOf": null,
+      "sourceGroup": "opencreator-import",
+      "rights": "unknown",
+      "licenseSignal": null,
+      "tags": [
+        "科技内容",
+        "电影感",
+        "冲击力"
+      ],
+      "mood": [
+        "紧张"
+      ],
+      "useCases": [
+        "重点揭示"
+      ],
+      "energy": 5,
+      "bpm": null,
+      "vocal": "unknown",
+      "loopable": "unknown",
+      "confidence": 0.62,
+      "analysis": {
+        "pass": "filename-plus-technical",
+        "pending": [
+          "bpm",
+          "integrated-loudness",
+          "vocal-detection",
+          "loop-points",
+          "license-review"
+        ]
+      },
+      "bytes": 7376076,
+      "duration": 184.372,
+      "bitrate": 320,
+      "codec": "mp3",
+      "sampleRate": 44100,
+      "channels": 2,
+      "sha256": "edbc018172ddbbe4dbece5db3bf34dd20f8e195828565219369f35fce94eeb3b",
+      "editorialProfiles": [
+        "cinematic-reveal",
+        "major-announcement"
+      ],
+      "editorialNotes": [
+        "偏紧张或史诗感，适合重点揭示，不建议全程压在人声下"
+      ],
+      "audio": {
+        "loudness": {
+          "integratedLufs": -8.65,
+          "truePeakDb": 0.45,
+          "loudnessRange": 3.3
+        },
+        "analyzedAt": "2026-12-17T01:28:59.156Z"
+      }
+    },
+    {
+      "id": "music-028",
+      "originalName": "OpenCreator-ROYALTY FREE Ceremony Music ⧸ Ceremony Background Music by MUSIC4VIDEO-w5kDpLE08dY.mp3",
+      "title": "ROYALTY FREE Ceremony Music ⧸ Ceremony Background Music by MUSIC4VIDEO",
+      "file": "inbox/OpenCreator-ROYALTY FREE Ceremony Music ⧸ Ceremony Background Music by MUSIC4VIDEO-w5kDpLE08dY.mp3",
+      "status": "inbox",
+      "duplicateOf": null,
+      "sourceGroup": "opencreator-import",
+      "rights": "needs-verification",
+      "licenseSignal": "filename mentions royalty free",
+      "tags": [
+        "科技内容",
+        "信息解释",
+        "文件名含 Royalty Free 信号"
+      ],
+      "mood": [
+        "可靠"
+      ],
+      "useCases": [
+        "产品介绍",
+        "功能演示"
+      ],
+      "energy": 3,
+      "bpm": null,
+      "vocal": "unknown",
+      "loopable": "unknown",
+      "confidence": 0.62,
+      "analysis": {
+        "pass": "filename-plus-technical",
+        "pending": [
+          "bpm",
+          "integrated-loudness",
+          "vocal-detection",
+          "loop-points",
+          "license-review"
+        ]
+      },
+      "bytes": 4155701,
+      "duration": 103.863,
+      "bitrate": 320,
+      "codec": "mp3",
+      "sampleRate": 44100,
+      "channels": 2,
+      "sha256": "6c7cbc47934a707538718dddc495348bd2eb4cae75f94299be0d617686bd386e",
+      "editorialProfiles": [
+        "product-explainer",
+        "ceremony-announcement",
+        "major-announcement"
+      ],
+      "editorialNotes": [
+        "偏庆典和宣布感，适合发布节点或结尾抬升"
+      ],
+      "audio": {
+        "loudness": {
+          "integratedLufs": -9.98,
+          "truePeakDb": 0.26,
+          "loudnessRange": 9.2
+        },
+        "analyzedAt": "2026-12-17T01:29:01.458Z"
+      }
+    },
+    {
+      "id": "music-029",
+      "originalName": "OpenCreator-ROYALTY FREE Event Presentation Music ⧸ Chill Hop Instrumental Music Royalty Free by MUSIC4VIDEO-Op_fUZf_KQc.mp3",
+      "title": "ROYALTY FREE Event Presentation Music ⧸ Chill Hop Instrumental Music Royalty Free by MUSIC4VIDEO",
+      "file": "inbox/OpenCreator-ROYALTY FREE Event Presentation Music ⧸ Chill Hop Instrumental Music Royalty Free by MUSIC4VIDEO-Op_fUZf_KQc.mp3",
+      "status": "inbox",
+      "duplicateOf": null,
+      "sourceGroup": "opencreator-import",
+      "rights": "needs-verification",
+      "licenseSignal": "filename mentions royalty free",
+      "tags": [
+        "科技内容",
+        "信息解释",
+        "文件名含 Royalty Free 信号"
+      ],
+      "mood": [
+        "可靠"
+      ],
+      "useCases": [
+        "产品介绍",
+        "功能演示"
+      ],
+      "energy": 3,
+      "bpm": null,
+      "vocal": "unknown",
+      "loopable": "unknown",
+      "confidence": 0.62,
+      "analysis": {
+        "pass": "filename-plus-technical",
+        "pending": [
+          "bpm",
+          "integrated-loudness",
+          "vocal-detection",
+          "loop-points",
+          "license-review"
+        ]
+      },
+      "bytes": 4955048,
+      "duration": 123.847,
+      "bitrate": 320,
+      "codec": "mp3",
+      "sampleRate": 44100,
+      "channels": 2,
+      "sha256": "9b7f2152a647e275d088fb530bad6d0f6195be4ccbe0587243bd0d30b1dcab9e",
+      "editorialProfiles": [
+        "product-explainer"
+      ],
+      "editorialNotes": [],
+      "audio": {
+        "loudness": {
+          "integratedLufs": -8.29,
+          "truePeakDb": 0.86,
+          "loudnessRange": 4.1
+        },
+        "analyzedAt": "2026-12-17T01:29:04.209Z"
+      }
+    },
+    {
+      "id": "music-030",
+      "originalName": "OpenCreator-ROYALTY FREE Upbeat Drums & Percussion Background Music For Typography Video Drums Background Music-2EJ1_cYTrJM.mp3",
+      "title": "ROYALTY FREE Upbeat Drums & Percussion Background Music For Typography Video Drums Background Music",
+      "file": "inbox/OpenCreator-ROYALTY FREE Upbeat Drums & Percussion Background Music For Typography Video Drums Background Music-2EJ1_cYTrJM.mp3",
+      "status": "inbox",
+      "duplicateOf": null,
+      "sourceGroup": "opencreator-import",
+      "rights": "needs-verification",
+      "licenseSignal": "filename mentions royalty free",
+      "tags": [
+        "科技内容",
+        "快节奏",
+        "文件名含 Royalty Free 信号"
+      ],
+      "mood": [
+        "兴奋"
+      ],
+      "useCases": [
+        "快节奏口播",
+        "快速字幕",
+        "数字动效"
+      ],
+      "energy": 4,
+      "bpm": null,
+      "vocal": "unknown",
+      "loopable": "unknown",
+      "confidence": 0.62,
+      "analysis": {
+        "pass": "filename-plus-technical",
+        "pending": [
+          "bpm",
+          "integrated-loudness",
+          "vocal-detection",
+          "loop-points",
+          "license-review"
+        ]
+      },
+      "bytes": 3605040,
+      "duration": 90.096,
+      "bitrate": 320,
+      "codec": "mp3",
+      "sampleRate": 44100,
+      "channels": 2,
+      "sha256": "b7db872d7498a4e422eb4075cf1485f66b7a2d3de6911f79cfbc69b8ad69eb40",
+      "editorialProfiles": [
+        "short-form-hook",
+        "kinetic-typography"
+      ],
+      "editorialNotes": [
+        "适合快速字幕、数字和关键词动效"
+      ],
+      "audio": {
+        "loudness": {
+          "integratedLufs": -13.11,
+          "truePeakDb": 0.96,
+          "loudnessRange": 3
+        },
+        "analyzedAt": "2026-12-17T01:29:06.234Z"
+      }
+    },
+    {
+      "id": "music-031",
+      "originalName": "OpenCreator-SOFI TUKKER - Batshit (Official Video) [Ultra Music]-VDndE432GpU.mp3",
+      "title": "SOFI TUKKER · Batshit (Official Video) [Ultra Music]",
+      "file": "inbox/OpenCreator-SOFI TUKKER - Batshit (Official Video) [Ultra Music]-VDndE432GpU.mp3",
+      "status": "inbox",
+      "duplicateOf": null,
+      "sourceGroup": "opencreator-import",
+      "rights": "unknown",
+      "licenseSignal": null,
+      "tags": [
+        "科技内容",
+        "快节奏",
+        "可能含人声"
+      ],
+      "mood": [
+        "兴奋"
+      ],
+      "useCases": [
+        "快节奏口播"
+      ],
+      "energy": 4,
+      "bpm": null,
+      "vocal": "possible",
+      "loopable": "unknown",
+      "confidence": 0.62,
+      "analysis": {
+        "pass": "filename-plus-technical",
+        "pending": [
+          "bpm",
+          "integrated-loudness",
+          "vocal-detection",
+          "loop-points",
+          "license-review"
+        ]
+      },
+      "bytes": 8733399,
+      "duration": 218.305,
+      "bitrate": 320,
+      "codec": "mp3",
+      "sampleRate": 44100,
+      "channels": 2,
+      "sha256": "1c6ed7b9b367321f523a53c8fd3dad9bb6cbea7c0ba19811988bd580fe5dec1c",
+      "editorialProfiles": [
+        "short-form-hook",
+        "playful-social"
+      ],
+      "editorialNotes": [
+        "个性和律动较强，适合开头钩子或转场，需重点确认版权"
+      ],
+      "audio": {
+        "loudness": {
+          "integratedLufs": -9.35,
+          "truePeakDb": 0.78,
+          "loudnessRange": 8.6
+        },
+        "analyzedAt": "2026-12-17T01:29:11.093Z"
+      }
+    },
+    {
+      "id": "music-032",
+      "originalName": "OpenCreator-SOFI TUKKER - Best Friend feat. NERVO, The Knocks & Alisa Ueno (Official Audio)-grQDRC6aYFM.mp3",
+      "title": "SOFI TUKKER · Best Friend feat. NERVO, The Knocks & Alisa Ueno (Official Audio)",
+      "file": "inbox/OpenCreator-SOFI TUKKER - Best Friend feat. NERVO, The Knocks & Alisa Ueno (Official Audio)-grQDRC6aYFM.mp3",
+      "status": "inbox",
+      "duplicateOf": null,
+      "sourceGroup": "opencreator-import",
+      "rights": "unknown",
+      "licenseSignal": null,
+      "tags": [
+        "科技内容",
+        "快节奏",
+        "可能含人声"
+      ],
+      "mood": [
+        "兴奋"
+      ],
+      "useCases": [
+        "快节奏口播"
+      ],
+      "energy": 4,
+      "bpm": null,
+      "vocal": "possible",
+      "loopable": "unknown",
+      "confidence": 0.62,
+      "analysis": {
+        "pass": "filename-plus-technical",
+        "pending": [
+          "bpm",
+          "integrated-loudness",
+          "vocal-detection",
+          "loop-points",
+          "license-review"
+        ]
+      },
+      "bytes": 7361448,
+      "duration": 184.007,
+      "bitrate": 320,
+      "codec": "mp3",
+      "sampleRate": 44100,
+      "channels": 2,
+      "sha256": "4b9ae54b5e3bf848579f1a306894cc584fd2bdc46875c38ddefcd105e53ad73d",
+      "editorialProfiles": [
+        "short-form-hook",
+        "playful-social"
+      ],
+      "editorialNotes": [
+        "个性和律动较强，适合开头钩子或转场，需重点确认版权"
+      ],
+      "audio": {
+        "loudness": {
+          "integratedLufs": -7.96,
+          "truePeakDb": 1.73,
+          "loudnessRange": 6.5
+        },
+        "analyzedAt": "2026-12-17T01:29:15.189Z"
+      }
+    },
+    {
+      "id": "music-033",
+      "originalName": "OpenCreator-Suzi Wu - Eat Them Apples (Official Video)-MMjoGhqWIsQ.mp3",
+      "title": "Suzi Wu · Eat Them Apples (Official Video)",
+      "file": "inbox/OpenCreator-Suzi Wu - Eat Them Apples (Official Video)-MMjoGhqWIsQ.mp3",
+      "status": "inbox",
+      "duplicateOf": null,
+      "sourceGroup": "opencreator-import",
+      "rights": "unknown",
+      "licenseSignal": null,
+      "tags": [
+        "科技内容",
+        "可能含人声"
+      ],
+      "mood": [
+        "待试听"
+      ],
+      "useCases": [
+        "待试听"
+      ],
+      "energy": 3,
+      "bpm": null,
+      "vocal": "possible",
+      "loopable": "unknown",
+      "confidence": 0.62,
+      "analysis": {
+        "pass": "filename-plus-technical",
+        "pending": [
+          "bpm",
+          "integrated-loudness",
+          "vocal-detection",
+          "loop-points",
+          "license-review"
+        ]
+      },
+      "bytes": 7111717,
+      "duration": 177.763,
+      "bitrate": 320,
+      "codec": "mp3",
+      "sampleRate": 44100,
+      "channels": 2,
+      "sha256": "36fd4fffc35f446f40e6abbd00a202656fc260a8006d5d69f2ddb2b420e06005",
+      "editorialProfiles": [
+        "short-form-hook",
+        "playful-social"
+      ],
+      "editorialNotes": [
+        "个性和律动较强，适合开头钩子或转场，需重点确认版权"
+      ],
+      "audio": {
+        "loudness": {
+          "integratedLufs": -9.45,
+          "truePeakDb": 1.44,
+          "loudnessRange": 11.1
+        },
+        "analyzedAt": "2026-12-17T01:29:19.129Z"
+      }
+    },
+    {
+      "id": "music-034",
+      "originalName": "OpenCreator-Upbeat Drums & Percussion Background Music For Typography Videos-ZOJ-MaV_Heg.mp3",
+      "title": "Upbeat Drums & Percussion Background Music For Typography Videos",
+      "file": "inbox/OpenCreator-Upbeat Drums & Percussion Background Music For Typography Videos-ZOJ-MaV_Heg.mp3",
+      "status": "inbox",
+      "duplicateOf": null,
+      "sourceGroup": "opencreator-import",
+      "rights": "unknown",
+      "licenseSignal": null,
+      "tags": [
+        "科技内容",
+        "快节奏"
+      ],
+      "mood": [
+        "兴奋"
+      ],
+      "useCases": [
+        "快节奏口播",
+        "快速字幕",
+        "数字动效"
+      ],
+      "energy": 4,
+      "bpm": null,
+      "vocal": "unknown",
+      "loopable": "unknown",
+      "confidence": 0.62,
+      "analysis": {
+        "pass": "filename-plus-technical",
+        "pending": [
+          "bpm",
+          "integrated-loudness",
+          "vocal-detection",
+          "loop-points",
+          "license-review"
+        ]
+      },
+      "bytes": 3050199,
+      "duration": 76.225,
+      "bitrate": 320,
+      "codec": "mp3",
+      "sampleRate": 44100,
+      "channels": 2,
+      "sha256": "8b2ade8f13934f2ad158622b0772ba6d60f271be9651a03ea9b607c41f17cd66",
+      "editorialProfiles": [
+        "short-form-hook",
+        "kinetic-typography"
+      ],
+      "editorialNotes": [
+        "适合快速字幕、数字和关键词动效"
+      ],
+      "audio": {
+        "loudness": {
+          "integratedLufs": -14.08,
+          "truePeakDb": -0.33,
+          "loudnessRange": 4.1
+        },
+        "analyzedAt": "2026-12-17T01:29:20.825Z"
+      }
+    },
+    {
+      "id": "music-035",
+      "originalName": "OpenCreator-Upbeat Drums ｜ Percussion Background Music For Kinetic Typography Video by MUSIC4VIDEO-Phc11ahejL0.mp3",
+      "title": "Upbeat Drums  ·  Percussion Background Music For Kinetic Typography Video by MUSIC4VIDEO",
+      "file": "inbox/OpenCreator-Upbeat Drums ｜ Percussion Background Music For Kinetic Typography Video by MUSIC4VIDEO-Phc11ahejL0.mp3",
+      "status": "inbox",
+      "duplicateOf": null,
+      "sourceGroup": "opencreator-import",
+      "rights": "unknown",
+      "licenseSignal": null,
+      "tags": [
+        "科技内容",
+        "快节奏"
+      ],
+      "mood": [
+        "兴奋"
+      ],
+      "useCases": [
+        "快节奏口播",
+        "快速字幕",
+        "数字动效"
+      ],
+      "energy": 4,
+      "bpm": null,
+      "vocal": "unknown",
+      "loopable": "unknown",
+      "confidence": 0.62,
+      "analysis": {
+        "pass": "filename-plus-technical",
+        "pending": [
+          "bpm",
+          "integrated-loudness",
+          "vocal-detection",
+          "loop-points",
+          "license-review"
+        ]
+      },
+      "bytes": 2611342,
+      "duration": 65.254,
+      "bitrate": 320,
+      "codec": "mp3",
+      "sampleRate": 44100,
+      "channels": 2,
+      "sha256": "bea69af7b0a02e3c70051b313ee0d3418eb3927294f475913679649b1cd73a51",
+      "editorialProfiles": [
+        "short-form-hook",
+        "kinetic-typography"
+      ],
+      "editorialNotes": [
+        "适合快速字幕、数字和关键词动效"
+      ],
+      "audio": {
+        "loudness": {
+          "integratedLufs": -9.25,
+          "truePeakDb": 1.21,
+          "loudnessRange": 2.5
+        },
+        "analyzedAt": "2026-12-17T01:29:22.271Z"
+      }
+    },
+    {
+      "id": "music-047",
+      "originalName": "pc一切都感觉之新.mp3",
+      "title": "pc一切都感觉之新",
+      "rights": "unknown",
+      "licenseSignal": null,
+      "confidence": 0.62,
+      "bpm": null,
+      "vocal": "unknown",
+      "loopable": "unknown",
+      "analysis": {
+        "pass": "filename-plus-technical",
+        "pending": [
+          "bpm",
+          "vocal-detection",
+          "loop-points",
+          "license-review"
+        ]
+      },
+      "editorialProfiles": [
+        "calm-tech-story",
+        "product-explainer"
+      ],
+      "tags": [
+        "科技内容",
+        "科技氛围"
+      ],
+      "mood": [
+        "未来感",
+        "克制"
+      ],
+      "useCases": [
+        "产品介绍",
+        "功能演示"
+      ],
+      "energy": 3,
+      "bytes": 2119889,
+      "duration": 66.247,
+      "bitrate": 256,
+      "codec": "mp3",
+      "sampleRate": 44100,
+      "channels": 2,
+      "file": "inbox/pc一切都感觉之新.mp3",
+      "sha256": "2b358081fd52cdf866ed7451e27b4b53ad70847b90f5bc9e4ee33d5b53e47a31",
+      "status": "inbox",
+      "duplicateOf": null
+    },
+    {
+      "id": "music-048",
+      "originalName": "po轻繁荣度巴普.mp3",
+      "title": "po轻繁荣度巴普",
+      "rights": "unknown",
+      "licenseSignal": null,
+      "confidence": 0.62,
+      "bpm": null,
+      "vocal": "unknown",
+      "loopable": "unknown",
+      "analysis": {
+        "pass": "filename-plus-technical",
+        "pending": [
+          "bpm",
+          "vocal-detection",
+          "loop-points",
+          "license-review"
+        ]
+      },
+      "editorialProfiles": [
+        "playful-social",
+        "groove-driven",
+        "short-form-hook"
+      ],
+      "tags": [
+        "科技内容",
+        "律动",
+        "个性"
+      ],
+      "mood": [
+        "轻松",
+        "俏皮"
+      ],
+      "useCases": [
+        "开头钩子",
+        "转场"
+      ],
+      "energy": 4,
+      "bytes": 3994018,
+      "duration": 124.813,
+      "bitrate": 256,
+      "codec": "mp3",
+      "sampleRate": 44100,
+      "channels": 2,
+      "file": "inbox/po轻繁荣度巴普.mp3",
+      "sha256": "0bc1c2f81d223ac8fdef763dfd5bb074792e05ee5b3b10b12d8a05b9a5132b65",
+      "status": "inbox",
+      "duplicateOf": null
+    },
+    {
+      "id": "music-049",
+      "originalName": "Spark Of Inspiration.mp3",
+      "title": "Spark Of Inspiration",
+      "rights": "unknown",
+      "licenseSignal": null,
+      "confidence": 0.62,
+      "bpm": null,
+      "vocal": "unknown",
+      "loopable": "unknown",
+      "analysis": {
+        "pass": "filename-plus-technical",
+        "pending": [
+          "bpm",
+          "vocal-detection",
+          "loop-points",
+          "license-review"
+        ]
+      },
+      "editorialProfiles": [
+        "calm-tech-story",
+        "product-explainer"
+      ],
+      "tags": [
+        "科技内容",
+        "明亮",
+        "激励"
+      ],
+      "mood": [
+        "积极",
+        "轻盈"
+      ],
+      "useCases": [
+        "开场",
+        "产品故事"
+      ],
+      "energy": 3,
+      "bytes": 6646513,
+      "duration": 166.06,
+      "bitrate": 320,
+      "codec": "mp3",
+      "sampleRate": 44100,
+      "channels": 2,
+      "file": "inbox/Spark Of Inspiration.mp3",
+      "sha256": "11105a0d5599ab0ac73175b3522a3ee0d8f1d06479ab8af649156430eb69ca55",
+      "status": "inbox",
+      "duplicateOf": null
+    },
+    {
+      "id": "music-050",
+      "originalName": "Sweet Dreams.mp3",
+      "title": "Sweet Dreams",
+      "rights": "unknown",
+      "licenseSignal": null,
+      "confidence": 0.62,
+      "bpm": null,
+      "vocal": "unknown",
+      "loopable": "unknown",
+      "analysis": {
+        "pass": "filename-plus-technical",
+        "pending": [
+          "bpm",
+          "vocal-detection",
+          "loop-points",
+          "license-review"
+        ]
+      },
+      "editorialProfiles": [
+        "playful-social",
+        "groove-driven",
+        "short-form-hook"
+      ],
+      "tags": [
+        "科技内容",
+        "律动",
+        "个性"
+      ],
+      "mood": [
+        "轻松",
+        "俏皮"
+      ],
+      "useCases": [
+        "开头钩子",
+        "转场"
+      ],
+      "energy": 4,
+      "bytes": 3464818,
+      "duration": 127.014,
+      "bitrate": 218,
+      "codec": "mp3",
+      "sampleRate": 44100,
+      "channels": 2,
+      "file": "inbox/Sweet Dreams.mp3",
+      "sha256": "cf04f1cc86db0b032ce166de02c760fcfabb804fa97cd8e1f37bcad5a87785c8",
+      "status": "inbox",
+      "duplicateOf": null
+    }
+  ]
+}
