@@ -7,3 +7,7 @@ audio/sfx/archive/*
 !*/.gitkeep
 music-index.json
 sfx-index.json
+.DS_Store
+node_modules/
+*.zip
+__pycache__/
