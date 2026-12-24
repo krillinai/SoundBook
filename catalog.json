@@ -47704,9 +47704,10 @@
    0.07
   ],
   "review": {
-   "group": "技术复核",
+   "group": "听感偏好",
    "reference": "022",
    "notes": [
+    "低频爆炸不作默认推荐",
     "尾部低电平过长（1013 ms）"
    ],
    "usage": "单次",
@@ -47721,7 +47722,7 @@
   "category": "低频爆破",
   "label": "低频爆炸 02",
   "tags": "boom sub bass impact 重音 冲击",
-  "file": "selected/S047.wav",
+  "file": "reserve/S047.wav",
   "author": "Kenney",
   "license": "CC0-1.0",
   "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -47884,10 +47885,10 @@
    0.077
   ],
   "review": {
-   "group": "入选",
+   "group": "听感偏好",
    "reference": "022",
    "notes": [
-    "主体 200 ms，参考 957 ms；峰均比 6.4 dB"
+    "低频爆炸不作默认推荐"
    ],
    "usage": "单次",
    "activeMs": 200,

@@ -14,12 +14,12 @@
 <script>
 const {data,icons}=/*DATA*/;
 const $=id=>document.getElementById(id), all=new Map(data.map(d=>[d.id,d]));
-const highlights='C06 P05 W05 I01 K023 H001 U10 M005 B004 S047 S021 F003 D011 Y012 X073 H011 S012 Y035'.split(' ');
+const highlights='C06 P05 W05 I01 K023 H001 U10 M005 B004 S021 F003 D011 Y012 X073 H011 S012 Y035'.split(' ');
 const selected=data.filter(d=>d.review.group==='入选');
 const picks=[...highlights.map(id=>all.get(id)).filter(d=>d?.review.group==='入选'),...selected.filter(d=>!highlights.includes(d.id))];
 const reserve=data.filter(d=>d.review.group!=='入选');
 const reason=document.createElement('select');reason.id='reason';reason.setAttribute('aria-label','未入选原因');reason.add(new Option('全部原因',''));
-for(const group of ['技术复核','风格偏离','剪辑适配','同类备选'])reason.add(new Option(group+' '+reserve.filter(d=>d.review.group===group).length,group));
+for(const group of ['听感偏好','技术复核','风格偏离','剪辑适配','同类备选'])reason.add(new Option(group+' '+reserve.filter(d=>d.review.group===group).length,group));
 $('clear').before(reason);
 const colors=['#b3e88c','#f1cb80','#f2a880','#83d8ed','#c2aff8','#a3cbff','#ffacbd'];
 const categories=[...new Set(data.map(d=>d.category))];
