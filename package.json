@@ -1,7 +1,9 @@
 {
-  "name": "@krillinai/media-packs",
+  "name": "@krillinai/soundbook",
   "version": "0.1.0",
-  "private": false,
+  "private": true,
   "type": "module",
-  "description": "Catalogs and local mounting conventions for Auteur music and sound effects."
+  "description": "SoundBook · Searchable offline CC0 sound effects for editors.",
+  "scripts": {"build": "node build.cjs", "test": "node verify.cjs"},
+  "devDependencies": {"lucide": "1.8.0"}
 }

@@ -1,24 +1,20 @@
-# Media Packs
+# SoundBook
 
-The metadata layer for Auteur's music and sound-effect library.
+面向视频剪辑与动效设计的离线音效库。下载完整仓库后打开 `index.html`，无需服务器。共 726 条、17 类，48 kHz / 24-bit WAV。音频、波形和搜索均在本地使用，来源链接需要联网。
 
-This first version intentionally tracks indexes, tags, editorial profiles and
-audio-analysis results, while keeping binary media outside Git. The local
-workspace remains the source of truth for the files themselves:
+| 路径 | 内容 |
+| --- | --- |
+| [selected](selected) | 306 条推荐，首页优先展示。 |
+| [reserve](reserve) | 420 条未入选，包括技术复核 150、同类备选 142、风格偏离 119、剪辑适配 9。 |
+| [catalog.json](catalog.json) | 稳定编号、标签、原始文件名、来源、校验值、波形和逐条评估。 |
+| [SOURCES.md](SOURCES.md) | 22 个来源页面和作者记录。 |
 
-```text
-workspace/
-├── Auteur/
-├── Auteur-Workspace/
-└── media-packs/
-```
+## 筛选口径
 
-Auteur checks this pack for `music/index.json` and `audio/sfx/index.json`, then
-falls back to the workspace when a binary is not present in the pack. This lets
-you keep a large or personally licensed library local without changing the
-timeline schema.
+这是用于缩小试听范围的自动初筛，不是人工听审或音质保证。参考集为本地 93 条剪辑音效，参考号取原文件名前三位，不是索引序号。518 条按同类或相近用途比较七个频段的能量分布、主体时长（累计能量 5% 至 95%）、10 ms 和 80 ms 峰均比。其余 208 条没有合适的对照，按用途检查。循环声看首尾接点，铺底声允许持续发声，单次动作侧重起音和收尾。相近变体保留在备选中，不代表录音有缺陷。
 
-Set `AUTEUR_MEDIA_PACK` when the pack is stored elsewhere. If you later want to
-distribute a subset of the library, add the selected binaries under
-`music/inbox`, `music/library` or `audio/sfx/inbox` and keep them out of the
-main repository unless their license permits redistribution.
+`npm test` 用 Node.js 核验目录、编号、来源及哈希。改动 `catalog.json` 或 `player.html.in` 后，安装开发依赖并运行 `npm run build` 重建离线网页。图标许可随 HTML 附带。
+
+## 与 Auteur 配合
+
+本仓库原名 `media-packs`。与 `Auteur` 同级放置，或通过 `AUTEUR_MEDIA_PACK` 指定路径。保留 `audio/sfx/index.json` 与 `music/index.json` 作为原有工程的兼容索引，未更换原有配音、音效或音乐。旧索引指向的私人素材不随本库提供，也不属于本库的 CC0 范围。CC0 来源说明仅对应 `selected/` 和 `reserve/` 中的音效，不覆盖代码、图标或整个仓库。
