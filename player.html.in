@@ -6,15 +6,23 @@
 @media(max-width:680px){main{padding:16px 0}header a{font-size:12px}h1{font-size:20px}nav{gap:1px;margin:14px 0 9px}nav button{font-size:13px;padding:0 6px}#seq{min-width:0}#seq svg,nav button svg,.cat,.time{display:none}.tools{flex-wrap:wrap;gap:6px}.search{flex:1 1 100%}select{flex:1;font-size:13px;min-width:0;padding:0 5px}.row{grid-template-columns:32px 106px minmax(32px,1fr) 27px 27px 27px;gap:4px;padding:8px 0}.name{font-size:13px}.sub{font-size:11px}.sub:after{content:' · ' attr(data-time)}.play{width:30px;height:30px}.source,.get,.star{padding:0 4px;justify-content:center}.pager{gap:2px}#count{min-width:50px}footer{gap:0}footer a{padding:0}}
 .row{row-gap:2px}.reason{grid-column:2/-1;color:#a8afac;font-size:12px;line-height:1.55}.reason strong{font-weight:500;color:#b5dc90;margin-right:10px}.reserve .reason strong{color:#eab888}.reason small{font-size:12px;color:#b7bfc1;margin-right:10px}.tools{flex-wrap:wrap}.search{min-width:190px}
 @media(max-width:680px){.reason{grid-column:1/-1;font-size:11px}.reason small{font-size:11px}nav button{padding:0 4px;font-size:12px}nav{flex-wrap:wrap}#count{display:none}select{max-width:31%;font-size:12px}#clear{padding:0 4px}.tools{gap:4px}}
+/*DECK_STYLE*/
 </style>
-<main><header><span id="mark"></span><h1>SoundBook</h1><small id="stats"></small><a href="SOURCES.md" target="_blank">CC0 · 来源与许可 ↗</a></header>
+<main><header><span id="mark"></span><h1>SoundBook</h1><label id="topSearch" class="search"></label><small id="stats"></small><a id="license" href="SOURCES.md" target="_blank">CC0 · 来源与许可</a></header>
+<section id="deck" aria-label="当前音效">
+ <canvas id="art" width="440" height="440" aria-hidden="true"></canvas>
+ <div id="track"><h2 id="title"></h2><div id="meta"></div>
+ <div class="transport"><button id="back" title="上一条"></button><button id="mainplay" title="播放"></button><button id="forward" title="下一条"></button></div></div>
+ <div id="scope"><div id="readout"><span id="elapsed"></span><span id="volume"><button id="mute" title="静音"></button><input id="level" type="range" min="0" max="100" value="80" aria-label="音量"></span></div>
+ <div id="scrub"><canvas id="large" width="1600" height="188"></canvas><input id="seek" aria-label="播放位置" type="range" min="0" max="1000" value="0"></div><div id="ruler"></div></div>
+</section>
 <nav><button id="selected"></button><button id="reserve"></button><button id="all">全部</button><button id="fav">收藏</button><button id="seq"></button></nav>
 <div class="tools"><label class="search"><input id="query" type="search" placeholder="搜索动作、音效、作者或编号" aria-label="搜索音效"></label><select id="category" aria-label="分类"><option value="">全部分类</option></select><select id="length" aria-label="时长"><option value="">所有时长</option><option value="short">短于 0.5 秒</option><option value="mid">0.5 至 2 秒</option><option value="long">超过 2 秒</option></select><button id="clear" title="重置筛选"></button><span id="count"></span></div>
 <div role="status" id="notice"></div><div id="results"></div><footer><span>48 kHz · 24 bit WAV</span><div class="pager"><button id="prev" title="上一页"></button><span id="page"></span><button id="next" title="下一页"></button></div></footer></main>
 <script>
 const {data,icons}=/*DATA*/;
 const $=id=>document.getElementById(id), all=new Map(data.map(d=>[d.id,d]));
-const highlights='C06 P05 W05 I01 K023 H001 U10 M005 B004 S021 F003 D011 Y012 X073 H011 S012 Y035'.split(' ');
+const highlights='W23 C06 P05 I01 K023 H001 U10 M005 B004 S021 F003 D011 Y012 X073 H011 S012 Y035'.split(' ');
 const selected=data.filter(d=>d.review.group==='入选');
 const picks=[...highlights.map(id=>all.get(id)).filter(d=>d?.review.group==='入选'),...selected.filter(d=>!highlights.includes(d.id))];
 const reserve=data.filter(d=>d.review.group!=='入选');
@@ -28,15 +36,18 @@ try{stars=new Set(JSON.parse(localStorage.getItem(storage)||localStorage.getItem
 let mode='selected',page=0,items=[],audio=null,timer=0;const size=30;
 const tabs=['selected','reserve','all','fav'];
 for(const cat of categories)$('category').add(new Option(cat,cat));
-$('mark').innerHTML=icons.AudioLines;$('stats').textContent=`${data.length} 条音效　/　${categories.length} 个分类　/　${new Set(data.map(d=>d.author)).size} 位作者`;
+$('mark').innerHTML=icons.AudioLines;$('stats').textContent=`${data.length} 条音效　·　${categories.length} 个分类　·　${new Set(data.map(d=>d.author)).size} 位作者`;
+$('topSearch').append($('query'));document.querySelector('.tools .search').remove();$('license').insertAdjacentHTML('beforeend',icons.ExternalLink);
+$('back').innerHTML=icons.SkipBack;$('forward').innerHTML=icons.SkipForward;$('mute').innerHTML=icons.Volume2;
 $('query').before(Object.assign(document.createElement('span'),{innerHTML:icons.Search}));
 $('clear').innerHTML=icons.RotateCcw;$('next').innerHTML=icons.ChevronRight;$('prev').innerHTML=icons.ChevronLeft;
-$('all').innerHTML=icons.Library+'全部 '+data.length;$('reserve').innerHTML=icons.Layers+'未入选 '+reserve.length;$('selected').innerHTML=icons.AudioLines+'推荐 '+picks.length;
+$('all').innerHTML='全部 <small>'+data.length+'</small>';$('reserve').innerHTML='未入选 <small>'+reserve.length+'</small>';$('selected').innerHTML='推荐 <small>'+picks.length+'</small>';
 const words=d=>[d.id,d.label,d.category,d.tags,d.original,d.author].join(' ').toLowerCase();
-const seqLabel=()=>{$('seq').innerHTML=audio?icons.Square+'停止播放':icons.ListMusic+'顺序试听'};
+/*DECK_SCRIPT*/
+const seqLabel=()=>{$('seq').innerHTML=audio?icons.Square+'停止播放':icons.ListMusic+'顺序试听';$('mainplay').innerHTML=audio?icons.Square:icons.Play;$('mainplay').title=audio?'停止播放':'播放'};
 function stop(){clearTimeout(timer);if(audio){audio.onended=null;audio.pause();audio=null}const row=document.querySelector('.active');if(row){row.classList.remove('active');row.querySelector('.play').innerHTML=icons.Play}seqLabel()}
-function play(d,position=-1){stop();$('notice').textContent='';const row=$(d.id);row.classList.add('active');row.querySelector('.play').innerHTML=icons.Square;
- const a=audio=new Audio(d.file);seqLabel();a.onended=()=>{if(position<0||position+1>=Math.min(items.length,(page+1)*size))return stop();timer=setTimeout(()=>play(items[position+1],position+1),380)};
+function play(d,position=-1,offset=0){stop();showTrack(d);$('notice').textContent='';const row=$(d.id);row.classList.add('active');row.querySelector('.play').innerHTML=icons.Square;
+ const a=audio=new Audio(d.file);a.volume=$('level').value/100;if(offset)a.currentTime=offset;seqLabel();tick(a);a.onended=()=>{if(position<0||position+1>=Math.min(items.length,(page+1)*size))return stop();timer=setTimeout(()=>play(items[position+1],position+1),380)};
  a.play().catch(()=>{if(audio===a){stop();$('notice').textContent='无法读取 '+d.file+'，请检查音效文件夹。'}})}
 function draw(c,d,color){const ctx=c.getContext('2d');c.width=864;c.height=68;ctx.fillStyle=color;d.wave.forEach((v,i)=>{const h=Math.max(2,v*64);ctx.fillRect(i*6,34-h/2,4,h)})}
 function starLabel(){$('fav').innerHTML=icons.Star+'收藏'+(stars.size?' '+stars.size:'')}
@@ -59,7 +70,10 @@ function render(){stop();$('notice').textContent='';starLabel();for(const tab of
  const note=document.createElement('div');note.className='reason';const group=document.createElement('strong'),ref=document.createElement('small');
  const r=d.review;group.textContent=r.group==='入选'?'推荐':r.group;ref.textContent=r.reference?'参考 '+r.reference:r.usage;
  if(r.group!=='入选')row.classList.add('reserve');note.append(group,ref,r.notes.join('；'));row.append(note);
- $('results').append(row);draw(el('canvas'),d,color)}}
+ note.hidden=true;const detail=document.createElement('button');detail.className='detail';detail.innerHTML=icons.Info;detail.title='审核详情 '+d.id;detail.setAttribute('aria-expanded','false');
+ detail.onclick=()=>{note.hidden=!note.hidden;detail.setAttribute('aria-expanded',!note.hidden)};note.before(detail);
+ $('results').append(row);draw(el('canvas'),d,color)}
+ showTrack(items[page*size]);}
 function reset(tab){mode=tab;page=0;reason.value=$('query').value=$('category').value=$('length').value='';render()}
 for(const tab of tabs)$(tab).onclick=()=>reset(tab);
 for(const id of ['query','category','length','reason'])$(id).oninput=()=>{page=0;render()};
