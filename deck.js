@@ -45,7 +45,7 @@ function showTrack(d) {
   current=d;$('deck').hidden=!d;
   if(!d)return;
   $(d.id).classList.add('current');$('title').textContent=d.label;
-  $('meta').textContent=d.id+'　/　'+d.category;
+  $('meta').textContent=d.id+' / '+d.category;
   $('ruler').replaceChildren();
   for(let i=0;i<=4;i++){
     const label=document.createElement('span');label.textContent=time(i*d.duration/4);$('ruler').append(label);
@@ -66,7 +66,7 @@ $('seek').onchange=e=>{if(!audio)play(current,-1,current.duration*e.target.value
 let lastVolume=80;
 $('level').oninput=()=>{
   const level=Number($('level').value);if(level)lastVolume=level;
-  $('mute').innerHTML=level?icons.Volume2:icons.VolumeX;$('mute').title=level?'静音':'取消静音';
+  $('mute').innerHTML=level?icons.Volume2:icons.VolumeX;$('mute').title=level?'Mute':'Unmute';
   if(audio)audio.volume=level/100;
 };
 $('mute').onclick=()=>{$('level').value=Number($('level').value)?0:lastVolume;$('level').oninput()};

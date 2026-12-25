@@ -31,8 +31,8 @@
       "originalName": "001-whoosh.wav",
       "type": "transition",
       "tags": [
-        "转场",
-        "移动"
+        "transition",
+        "movement"
       ],
       "intensity": 0.55,
       "loopable": false,
@@ -52,8 +52,8 @@
       "originalName": "002-click.wav",
       "type": "ui",
       "tags": [
-        "操作",
-        "界面反馈"
+        "action",
+        "UI feedback"
       ],
       "intensity": 0.35,
       "loopable": false,
@@ -73,7 +73,7 @@
       "originalName": "003-pop.wav",
       "type": "accent",
       "tags": [
-        "待试听"
+        "needs review"
       ],
       "intensity": 0.5,
       "loopable": false,
@@ -93,9 +93,9 @@
       "originalName": "004-cash.wav",
       "type": "reward",
       "tags": [
-        "数据",
-        "收益",
-        "结果"
+        "data",
+        "earnings",
+        "result"
       ],
       "intensity": 0.65,
       "loopable": false,
@@ -115,8 +115,8 @@
       "originalName": "005-wrong.wav",
       "type": "reaction",
       "tags": [
-        "错误",
-        "反应"
+        "error",
+        "reaction"
       ],
       "intensity": 0.6,
       "loopable": false,
@@ -136,8 +136,8 @@
       "originalName": "006-woosh.wav",
       "type": "transition",
       "tags": [
-        "转场",
-        "移动"
+        "transition",
+        "movement"
       ],
       "intensity": 0.55,
       "loopable": false,
@@ -157,8 +157,8 @@
       "originalName": "007-discord-join.wav",
       "type": "ui",
       "tags": [
-        "操作",
-        "界面反馈"
+        "action",
+        "UI feedback"
       ],
       "intensity": 0.35,
       "loopable": false,
@@ -178,8 +178,8 @@
       "originalName": "008-discord-leave.wav",
       "type": "ui",
       "tags": [
-        "操作",
-        "界面反馈"
+        "action",
+        "UI feedback"
       ],
       "intensity": 0.35,
       "loopable": false,
@@ -199,8 +199,8 @@
       "originalName": "009-apple-notification.wav",
       "type": "ui",
       "tags": [
-        "操作",
-        "界面反馈"
+        "action",
+        "UI feedback"
       ],
       "intensity": 0.35,
       "loopable": false,
@@ -220,8 +220,8 @@
       "originalName": "010-anime-wow.wav",
       "type": "reaction",
       "tags": [
-        "反应",
-        "短视频"
+        "reaction",
+        "short video"
       ],
       "intensity": 0.65,
       "loopable": false,
@@ -241,8 +241,8 @@
       "originalName": "011-holy.wav",
       "type": "reaction",
       "tags": [
-        "反应",
-        "短视频"
+        "reaction",
+        "short video"
       ],
       "intensity": 0.65,
       "loopable": false,
@@ -262,8 +262,8 @@
       "originalName": "012-punch.wav",
       "type": "impact",
       "tags": [
-        "重点落点",
-        "冲击"
+        "emphasis",
+        "impact"
       ],
       "intensity": 0.9,
       "loopable": false,
@@ -283,8 +283,8 @@
       "originalName": "013-whoosh-2.wav",
       "type": "transition",
       "tags": [
-        "转场",
-        "移动"
+        "transition",
+        "movement"
       ],
       "intensity": 0.55,
       "loopable": false,
@@ -304,8 +304,8 @@
       "originalName": "014-paper.wav",
       "type": "texture",
       "tags": [
-        "环境",
-        "质感"
+        "ambience",
+        "texture"
       ],
       "intensity": 0.4,
       "loopable": true,
@@ -325,9 +325,9 @@
       "originalName": "015-coin.wav",
       "type": "reward",
       "tags": [
-        "数据",
-        "收益",
-        "结果"
+        "data",
+        "earnings",
+        "result"
       ],
       "intensity": 0.65,
       "loopable": false,
@@ -347,7 +347,7 @@
       "originalName": "016-scannind.wav",
       "type": "accent",
       "tags": [
-        "待试听"
+        "needs review"
       ],
       "intensity": 0.5,
       "loopable": false,
@@ -367,7 +367,7 @@
       "originalName": "017-party-horn.wav",
       "type": "accent",
       "tags": [
-        "待试听"
+        "needs review"
       ],
       "intensity": 0.5,
       "loopable": false,
@@ -387,7 +387,7 @@
       "originalName": "018-glitch.wav",
       "type": "accent",
       "tags": [
-        "待试听"
+        "needs review"
       ],
       "intensity": 0.5,
       "loopable": false,
@@ -407,8 +407,8 @@
       "originalName": "019-anvil.wav",
       "type": "impact",
       "tags": [
-        "重点落点",
-        "冲击"
+        "emphasis",
+        "impact"
       ],
       "intensity": 0.9,
       "loopable": false,
@@ -428,8 +428,8 @@
       "originalName": "020-riser.wav",
       "type": "tension",
       "tags": [
-        "铺垫",
-        "悬念"
+        "build-up",
+        "suspense"
       ],
       "intensity": 0.75,
       "loopable": false,
@@ -449,8 +449,8 @@
       "originalName": "021-sudden-suspense.wav",
       "type": "tension",
       "tags": [
-        "铺垫",
-        "悬念"
+        "build-up",
+        "suspense"
       ],
       "intensity": 0.75,
       "loopable": false,
@@ -470,8 +470,8 @@
       "originalName": "022-boom.wav",
       "type": "impact",
       "tags": [
-        "重点落点",
-        "冲击"
+        "emphasis",
+        "impact"
       ],
       "intensity": 0.9,
       "loopable": false,
@@ -491,8 +491,8 @@
       "originalName": "023-crack-glass.wav",
       "type": "impact",
       "tags": [
-        "重点落点",
-        "冲击"
+        "emphasis",
+        "impact"
       ],
       "intensity": 0.9,
       "loopable": false,
@@ -512,8 +512,8 @@
       "originalName": "024-timer.wav",
       "type": "timer",
       "tags": [
-        "计时",
-        "节奏"
+        "timer",
+        "rhythm"
       ],
       "intensity": 0.45,
       "loopable": true,
@@ -533,9 +533,9 @@
       "originalName": "025-mario-coin.wav",
       "type": "reward",
       "tags": [
-        "数据",
-        "收益",
-        "结果"
+        "data",
+        "earnings",
+        "result"
       ],
       "intensity": 0.65,
       "loopable": false,
@@ -555,8 +555,8 @@
       "originalName": "026-transition.wav",
       "type": "transition",
       "tags": [
-        "转场",
-        "移动"
+        "transition",
+        "movement"
       ],
       "intensity": 0.55,
       "loopable": false,
@@ -576,8 +576,8 @@
       "originalName": "027-ding.wav",
       "type": "ui",
       "tags": [
-        "操作",
-        "界面反馈"
+        "action",
+        "UI feedback"
       ],
       "intensity": 0.35,
       "loopable": false,
@@ -597,8 +597,8 @@
       "originalName": "028-keyboard.wav",
       "type": "ui",
       "tags": [
-        "操作",
-        "界面反馈"
+        "action",
+        "UI feedback"
       ],
       "intensity": 0.35,
       "loopable": false,
@@ -618,8 +618,8 @@
       "originalName": "029-faahhh.wav",
       "type": "reaction",
       "tags": [
-        "反应",
-        "短视频"
+        "reaction",
+        "short video"
       ],
       "intensity": 0.65,
       "loopable": false,
@@ -639,8 +639,8 @@
       "originalName": "030-duck-toy.wav",
       "type": "reaction",
       "tags": [
-        "反应",
-        "短视频"
+        "reaction",
+        "short video"
       ],
       "intensity": 0.65,
       "loopable": false,
@@ -660,8 +660,8 @@
       "originalName": "031-awkward-pause.wav",
       "type": "reaction",
       "tags": [
-        "错误",
-        "反应"
+        "error",
+        "reaction"
       ],
       "intensity": 0.6,
       "loopable": false,
@@ -681,7 +681,7 @@
       "originalName": "032-twich-alert.wav",
       "type": "accent",
       "tags": [
-        "待试听"
+        "needs review"
       ],
       "intensity": 0.5,
       "loopable": false,
@@ -701,7 +701,7 @@
       "originalName": "033-pop.wav",
       "type": "accent",
       "tags": [
-        "待试听"
+        "needs review"
       ],
       "intensity": 0.5,
       "loopable": false,
@@ -721,8 +721,8 @@
       "originalName": "034-camera-shutter.wav",
       "type": "camera",
       "tags": [
-        "截图",
-        "拍摄"
+        "screenshot",
+        "camera"
       ],
       "intensity": 0.4,
       "loopable": false,
@@ -742,8 +742,8 @@
       "originalName": "035-whoosh-3.wav",
       "type": "transition",
       "tags": [
-        "转场",
-        "移动"
+        "transition",
+        "movement"
       ],
       "intensity": 0.55,
       "loopable": false,
@@ -763,7 +763,7 @@
       "originalName": "036-among-us.wav",
       "type": "accent",
       "tags": [
-        "待试听"
+        "needs review"
       ],
       "intensity": 0.5,
       "loopable": false,
@@ -783,8 +783,8 @@
       "originalName": "039-taco-bell.wav",
       "type": "ui",
       "tags": [
-        "操作",
-        "界面反馈"
+        "action",
+        "UI feedback"
       ],
       "intensity": 0.35,
       "loopable": false,
@@ -804,8 +804,8 @@
       "originalName": "040-nope.wav",
       "type": "reaction",
       "tags": [
-        "错误",
-        "反应"
+        "error",
+        "reaction"
       ],
       "intensity": 0.6,
       "loopable": false,
@@ -825,8 +825,8 @@
       "originalName": "041-core.wav",
       "type": "tension",
       "tags": [
-        "铺垫",
-        "悬念"
+        "build-up",
+        "suspense"
       ],
       "intensity": 0.75,
       "loopable": false,
@@ -846,8 +846,8 @@
       "originalName": "042-cartoon-transition.wav",
       "type": "transition",
       "tags": [
-        "转场",
-        "移动"
+        "transition",
+        "movement"
       ],
       "intensity": 0.55,
       "loopable": false,
@@ -867,8 +867,8 @@
       "originalName": "043-omg.wav",
       "type": "reaction",
       "tags": [
-        "反应",
-        "短视频"
+        "reaction",
+        "short video"
       ],
       "intensity": 0.65,
       "loopable": false,
@@ -888,8 +888,8 @@
       "originalName": "044-disappointed.wav",
       "type": "reaction",
       "tags": [
-        "错误",
-        "反应"
+        "error",
+        "reaction"
       ],
       "intensity": 0.6,
       "loopable": false,
@@ -909,8 +909,8 @@
       "originalName": "045-aliens.wav",
       "type": "texture",
       "tags": [
-        "环境",
-        "质感"
+        "ambience",
+        "texture"
       ],
       "intensity": 0.4,
       "loopable": true,
@@ -930,8 +930,8 @@
       "originalName": "046-what-button.wav",
       "type": "ui",
       "tags": [
-        "操作",
-        "界面反馈"
+        "action",
+        "UI feedback"
       ],
       "intensity": 0.35,
       "loopable": false,
@@ -951,8 +951,8 @@
       "originalName": "047-bruhh.wav",
       "type": "reaction",
       "tags": [
-        "错误",
-        "反应"
+        "error",
+        "reaction"
       ],
       "intensity": 0.6,
       "loopable": false,
@@ -972,8 +972,8 @@
       "originalName": "049-cartoon-eat.wav",
       "type": "reaction",
       "tags": [
-        "反应",
-        "短视频"
+        "reaction",
+        "short video"
       ],
       "intensity": 0.65,
       "loopable": false,
@@ -993,7 +993,7 @@
       "originalName": "050-rizzz.wav",
       "type": "accent",
       "tags": [
-        "待试听"
+        "needs review"
       ],
       "intensity": 0.5,
       "loopable": false,
@@ -1013,8 +1013,8 @@
       "originalName": "051-clock-tickig.wav",
       "type": "timer",
       "tags": [
-        "计时",
-        "节奏"
+        "timer",
+        "rhythm"
       ],
       "intensity": 0.45,
       "loopable": true,
@@ -1034,8 +1034,8 @@
       "originalName": "052-ding.wav",
       "type": "ui",
       "tags": [
-        "操作",
-        "界面反馈"
+        "action",
+        "UI feedback"
       ],
       "intensity": 0.35,
       "loopable": false,
@@ -1055,8 +1055,8 @@
       "originalName": "053-click.wav",
       "type": "ui",
       "tags": [
-        "操作",
-        "界面反馈"
+        "action",
+        "UI feedback"
       ],
       "intensity": 0.35,
       "loopable": false,
@@ -1076,8 +1076,8 @@
       "originalName": "054-camera-shut.wav",
       "type": "camera",
       "tags": [
-        "截图",
-        "拍摄"
+        "screenshot",
+        "camera"
       ],
       "intensity": 0.4,
       "loopable": false,
@@ -1097,8 +1097,8 @@
       "originalName": "055-bell.wav",
       "type": "ui",
       "tags": [
-        "操作",
-        "界面反馈"
+        "action",
+        "UI feedback"
       ],
       "intensity": 0.35,
       "loopable": false,
@@ -1118,8 +1118,8 @@
       "originalName": "056-woosh-4.wav",
       "type": "transition",
       "tags": [
-        "转场",
-        "移动"
+        "transition",
+        "movement"
       ],
       "intensity": 0.55,
       "loopable": false,
@@ -1139,8 +1139,8 @@
       "originalName": "057-swish.wav",
       "type": "transition",
       "tags": [
-        "转场",
-        "移动"
+        "transition",
+        "movement"
       ],
       "intensity": 0.55,
       "loopable": false,
@@ -1160,8 +1160,8 @@
       "originalName": "058-mouse-click.wav",
       "type": "ui",
       "tags": [
-        "操作",
-        "界面反馈"
+        "action",
+        "UI feedback"
       ],
       "intensity": 0.35,
       "loopable": false,
@@ -1181,8 +1181,8 @@
       "originalName": "059-camera-snapshot.wav",
       "type": "camera",
       "tags": [
-        "截图",
-        "拍摄"
+        "screenshot",
+        "camera"
       ],
       "intensity": 0.4,
       "loopable": false,
@@ -1202,8 +1202,8 @@
       "originalName": "060-explosion.wav",
       "type": "impact",
       "tags": [
-        "重点落点",
-        "冲击"
+        "emphasis",
+        "impact"
       ],
       "intensity": 0.9,
       "loopable": false,
@@ -1223,7 +1223,7 @@
       "originalName": "061-bubble.wav",
       "type": "accent",
       "tags": [
-        "待试听"
+        "needs review"
       ],
       "intensity": 0.5,
       "loopable": false,
@@ -1243,8 +1243,8 @@
       "originalName": "062-mysterious.wav",
       "type": "tension",
       "tags": [
-        "铺垫",
-        "悬念"
+        "build-up",
+        "suspense"
       ],
       "intensity": 0.75,
       "loopable": false,
@@ -1264,9 +1264,9 @@
       "originalName": "063-cash-register.wav",
       "type": "reward",
       "tags": [
-        "数据",
-        "收益",
-        "结果"
+        "data",
+        "earnings",
+        "result"
       ],
       "intensity": 0.65,
       "loopable": false,
@@ -1286,8 +1286,8 @@
       "originalName": "064-cartoon-sudden.wav",
       "type": "reaction",
       "tags": [
-        "反应",
-        "短视频"
+        "reaction",
+        "short video"
       ],
       "intensity": 0.65,
       "loopable": false,
@@ -1307,8 +1307,8 @@
       "originalName": "065-beep.wav",
       "type": "ui",
       "tags": [
-        "操作",
-        "界面反馈"
+        "action",
+        "UI feedback"
       ],
       "intensity": 0.35,
       "loopable": false,
@@ -1328,8 +1328,8 @@
       "originalName": "066-questioning-ah.wav",
       "type": "reaction",
       "tags": [
-        "错误",
-        "反应"
+        "error",
+        "reaction"
       ],
       "intensity": 0.6,
       "loopable": false,
@@ -1349,8 +1349,8 @@
       "originalName": "067-paper-swipe.wav",
       "type": "transition",
       "tags": [
-        "转场",
-        "移动"
+        "transition",
+        "movement"
       ],
       "intensity": 0.55,
       "loopable": false,
@@ -1370,8 +1370,8 @@
       "originalName": "068-bell-ring.wav",
       "type": "ui",
       "tags": [
-        "操作",
-        "界面反馈"
+        "action",
+        "UI feedback"
       ],
       "intensity": 0.35,
       "loopable": false,
@@ -1391,8 +1391,8 @@
       "originalName": "069-crickets.wav",
       "type": "texture",
       "tags": [
-        "环境",
-        "质感"
+        "ambience",
+        "texture"
       ],
       "intensity": 0.4,
       "loopable": true,
@@ -1412,8 +1412,8 @@
       "originalName": "070-incorrect.wav",
       "type": "reaction",
       "tags": [
-        "错误",
-        "反应"
+        "error",
+        "reaction"
       ],
       "intensity": 0.6,
       "loopable": false,
@@ -1433,7 +1433,7 @@
       "originalName": "071-correct.wav",
       "type": "accent",
       "tags": [
-        "待试听"
+        "needs review"
       ],
       "intensity": 0.5,
       "loopable": false,
@@ -1453,7 +1453,7 @@
       "originalName": "072-sad-violin.wav",
       "type": "accent",
       "tags": [
-        "待试听"
+        "needs review"
       ],
       "intensity": 0.5,
       "loopable": false,
@@ -1473,8 +1473,8 @@
       "originalName": "073-minecraft-hit.wav",
       "type": "impact",
       "tags": [
-        "重点落点",
-        "冲击"
+        "emphasis",
+        "impact"
       ],
       "intensity": 0.9,
       "loopable": false,
@@ -1494,7 +1494,7 @@
       "originalName": "074-windows-error.wav",
       "type": "accent",
       "tags": [
-        "待试听"
+        "needs review"
       ],
       "intensity": 0.5,
       "loopable": false,
@@ -1514,8 +1514,8 @@
       "originalName": "075-moving-stone.wav",
       "type": "impact",
       "tags": [
-        "重点落点",
-        "冲击"
+        "emphasis",
+        "impact"
       ],
       "intensity": 0.9,
       "loopable": false,
@@ -1535,8 +1535,8 @@
       "originalName": "076-dexter-meme.wav",
       "type": "reaction",
       "tags": [
-        "反应",
-        "短视频"
+        "reaction",
+        "short video"
       ],
       "intensity": 0.65,
       "loopable": false,
@@ -1556,9 +1556,9 @@
       "originalName": "077-money-counter.wav",
       "type": "reward",
       "tags": [
-        "数据",
-        "收益",
-        "结果"
+        "data",
+        "earnings",
+        "result"
       ],
       "intensity": 0.65,
       "loopable": false,
@@ -1578,9 +1578,9 @@
       "originalName": "078-apple-pay.wav",
       "type": "reward",
       "tags": [
-        "数据",
-        "收益",
-        "结果"
+        "data",
+        "earnings",
+        "result"
       ],
       "intensity": 0.65,
       "loopable": false,
@@ -1600,8 +1600,8 @@
       "originalName": "079-yeppiii.wav",
       "type": "reaction",
       "tags": [
-        "反应",
-        "短视频"
+        "reaction",
+        "short video"
       ],
       "intensity": 0.65,
       "loopable": false,
@@ -1621,8 +1621,8 @@
       "originalName": "080-undertaker-bell.wav",
       "type": "ui",
       "tags": [
-        "操作",
-        "界面反馈"
+        "action",
+        "UI feedback"
       ],
       "intensity": 0.35,
       "loopable": false,
@@ -1642,8 +1642,8 @@
       "originalName": "081-spider-man.wav",
       "type": "reaction",
       "tags": [
-        "反应",
-        "短视频"
+        "reaction",
+        "short video"
       ],
       "intensity": 0.65,
       "loopable": false,
@@ -1663,8 +1663,8 @@
       "originalName": "082-ouch.wav",
       "type": "reaction",
       "tags": [
-        "错误",
-        "反应"
+        "error",
+        "reaction"
       ],
       "intensity": 0.6,
       "loopable": false,
@@ -1684,8 +1684,8 @@
       "originalName": "084-terrifying.wav",
       "type": "tension",
       "tags": [
-        "铺垫",
-        "悬念"
+        "build-up",
+        "suspense"
       ],
       "intensity": 0.75,
       "loopable": false,
@@ -1705,7 +1705,7 @@
       "originalName": "085-experience.wav",
       "type": "accent",
       "tags": [
-        "待试听"
+        "needs review"
       ],
       "intensity": 0.5,
       "loopable": false,
@@ -1725,8 +1725,8 @@
       "originalName": "087-door.wav",
       "type": "texture",
       "tags": [
-        "环境",
-        "质感"
+        "ambience",
+        "texture"
       ],
       "intensity": 0.4,
       "loopable": true,
@@ -1746,7 +1746,7 @@
       "originalName": "088-minecraft-eat.wav",
       "type": "accent",
       "tags": [
-        "待试听"
+        "needs review"
       ],
       "intensity": 0.5,
       "loopable": false,
@@ -1766,8 +1766,8 @@
       "originalName": "089-noni.wav",
       "type": "reaction",
       "tags": [
-        "反应",
-        "短视频"
+        "reaction",
+        "short video"
       ],
       "intensity": 0.65,
       "loopable": false,
@@ -1787,8 +1787,8 @@
       "originalName": "090-hee-hee.wav",
       "type": "reaction",
       "tags": [
-        "反应",
-        "短视频"
+        "reaction",
+        "short video"
       ],
       "intensity": 0.65,
       "loopable": false,
@@ -1808,7 +1808,7 @@
       "originalName": "091-low-honor.wav",
       "type": "accent",
       "tags": [
-        "待试听"
+        "needs review"
       ],
       "intensity": 0.5,
       "loopable": false,
@@ -1828,7 +1828,7 @@
       "originalName": "092-directed-by.wav",
       "type": "accent",
       "tags": [
-        "待试听"
+        "needs review"
       ],
       "intensity": 0.5,
       "loopable": false,
@@ -1848,8 +1848,8 @@
       "originalName": "094-huh-cat.wav",
       "type": "reaction",
       "tags": [
-        "错误",
-        "反应"
+        "error",
+        "reaction"
       ],
       "intensity": 0.6,
       "loopable": false,
@@ -1869,8 +1869,8 @@
       "originalName": "095-gta-v-wasted.wav",
       "type": "reaction",
       "tags": [
-        "反应",
-        "短视频"
+        "reaction",
+        "short video"
       ],
       "intensity": 0.65,
       "loopable": false,
@@ -1890,8 +1890,8 @@
       "originalName": "096-death-fortnite.wav",
       "type": "reaction",
       "tags": [
-        "反应",
-        "短视频"
+        "reaction",
+        "short video"
       ],
       "intensity": 0.65,
       "loopable": false,
@@ -1911,8 +1911,8 @@
       "originalName": "097-ach.wav",
       "type": "reaction",
       "tags": [
-        "反应",
-        "短视频"
+        "reaction",
+        "short video"
       ],
       "intensity": 0.65,
       "loopable": false,
@@ -1932,8 +1932,8 @@
       "originalName": "098-bone-crack.wav",
       "type": "impact",
       "tags": [
-        "重点落点",
-        "冲击"
+        "emphasis",
+        "impact"
       ],
       "intensity": 0.9,
       "loopable": false,
@@ -1953,8 +1953,8 @@
       "originalName": "099-augh.wav",
       "type": "reaction",
       "tags": [
-        "反应",
-        "短视频"
+        "reaction",
+        "short video"
       ],
       "intensity": 0.65,
       "loopable": false,
