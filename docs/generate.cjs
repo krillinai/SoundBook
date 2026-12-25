@@ -5,13 +5,13 @@ process.chdir(__dirname);
 for (const dir of ['brand','previews']) fs.mkdirSync(dir, {recursive:true});
 
 const categories = [...new Set(data.map(d => d.category))];
-const nav = categories.map(c => `[${c}](#${c})`).join(' · ');
-const lines = ['# SoundBook 音效索引', '', '[返回首页](../README.md) · [使用指南](guide.md) · [来源与许可](../SOURCES.md)', '',
-  `${data.length} 条 WAV，按 ${categories.length} 个分类排列。点击名称打开文件，或把编号输入离线播放器。每组按时长从短到长排列。`, '', nav, ''];
+const nav = categories.map(c => `[${c}](#${c.toLowerCase().replaceAll(' ', '-')})`).join(' · ');
+const lines = ['# SoundBook Index', '', '[Home](../README.md) · [Guide](guide.md) · [What does CC0 mean?](../README.md#what-does-cc0-mean) · [Sources](../SOURCES.md)', '',
+  `${data.length} WAV files in ${categories.length} categories, shortest first within each category. Select a name to open the file, or search for its ID in the offline player.`, '', nav, ''];
 for (const category of categories) {
   const clips = data.filter(d => d.category === category).sort((a,b) => a.duration - b.duration);
-  lines.push(`## ${category}`, '', `${clips.length} 条 · [回到索引](#soundbook-音效索引)`, '',
-    '| 名称 | 编号 | 时长（秒） | 作者与来源 |', '| --- | --- | ---: | --- |');
+  lines.push(`## ${category}`, '', `${clips.length} sounds · [Back to top](#soundbook-index)`, '',
+    '| Sound | ID | Seconds | Creator and source |', '| --- | --- | ---: | --- |');
   for (const d of clips) lines.push(`| [${d.label}](../${d.file}) | \`${d.id}\` | ${d.duration.toFixed(2)} | [${d.author}](${d.source}) |`);
   lines.push('');
 }

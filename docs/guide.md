@@ -1,55 +1,57 @@
-# SoundBook 使用指南
+# SoundBook Guide
 
-[返回首页](../README.md) · [音效索引](catalog.md) · [来源与许可](../SOURCES.md)
+[Home](../README.md) · [Sound index](catalog.md) · [What does CC0 mean?](../README.md#what-does-cc0-mean) · [Sources](../SOURCES.md)
 
-## 从动作找声音
+## Find a sound
 
-解压整个仓库，双击根目录的 `index.html`。搜索和播放都在本地完成。点击列表中的作者会打开外部发布页。
+Extract the whole repository and open `index.html`. Search and playback work offline. Selecting a creator opens the original source page online.
 
-| 想找什么 | 搜索框输入 | 再试一个条件 |
+| What you need | Search | Narrow it down |
 | --- | --- | --- |
-| 键盘上按了一下 | `keyboard` | 短于 0.5 秒，留下三个单键版本 |
-| 一整段输入过程 | `keyboard` | 超过 2 秒，留下 `K006` |
-| 书页翻过去 | `翻页` | 顺序试听四个版本，比较纸张的收尾 |
-| 在街景下铺一层车声 | `traffic loop` | 拖动波形听中段，再检查接点 |
-| 复用某个镜头的确认声 | `U10` | 直接按编号定位 |
+| One keystroke | `keyboard` | Choose **Under 0.5 s** to compare three single keys. |
+| A typing sequence | `keyboard` | Choose **Over 2 s** to find `K006`. |
+| A page turning | `page flip` | Use **Play page** to compare four endings. |
+| Traffic under a street scene | `traffic loop` | Listen to the middle, then check the loop point. |
+| A familiar confirmation cue | `U10` | Search by ID to find the same file again. |
 
-搜索会检查编号、名称、分类、标签、原始文件名和作者。空格分隔的词必须同时命中同一条音效。分类和时长条件可以叠加。没有结果时，先点重置，再确认当前在「全部音效」。
+Search checks the ID, name, category, tags, original filename and creator. Every word must match the same sound. Combine a category with a duration filter, or reset the filters and switch to **All sounds** to start over.
 
-## 比较和收藏
+## Compare and save
 
-- 点击列表播放键或小波形开始试听。拖动顶部大波形定位，上一条和下一条按当前筛选结果切换。
-- 「顺序试听」从当前页第一条开始，播完本页停止。点星标把候选放到「收藏」，再逐条比较。收藏只保存在当前浏览器。
-- 离线页面的文件图标会打开 WAV，可右键另存。也可以在 `selected/` 里按编号找到文件，拖入剪辑软件。建议把用到的 WAV 和项目一起归档，避免换机器后丢失引用。
+- Select a play button or small waveform to listen. Drag across the large waveform to seek. Previous and next follow the filtered list.
+- **Play page** starts with the first sound on the current page and stops at the last. Star sounds to compare them under **Favorites**. Favorites stay in your browser.
+- When browsing offline, select the file icon to open a WAV or right-click to save it. You can also drag the file from `selected/` into your editor. Archive the WAV alongside your edit so the project still works on another machine.
 
-## 把声音对准画面
+## Sync sound to picture
 
-以 [W05](../selected/W05.wav) 为例：整条约 0.42 秒，波形峰值在开头后约 104 毫秒。假设卡片滑过屏幕中央时速度最快，可以先让音效提前约 0.10 秒开始，令峰值接近这一帧。在 30 fps 时间线上相当于提前约 3 帧。
+[W05](../selected/W05.wav) lasts about 0.42 seconds and peaks 104 ms after it starts. For a card sliding across the screen, start the swish roughly three frames before the fastest movement at 30 fps. Listen again with the voice-over.
 
-峰值只是试放的位置。翻书时，纸张开始抬起和落回桌面是两个动作；如果要强调落下，就听收尾，对准书页贴平的那一刻。最后带着旁白播放一次，再静音对比。如果动作已经足够清楚，去掉这条音效也可以。
+The peak is a starting point. A page lifting and a page settling are two different actions. To emphasize the second, line up the end of the rustle with the moment the paper lies flat. Compare the scene with and without the effect.
 
-## 筛选与许可
+## Selection and provenance
 
-选集经过自动初筛和编辑取舍，尚未逐条人工听审。有同类参照时，比较频谱、主体时长和短时动态，减少相似版本。单次动作检查起音与收尾，循环素材检查接点。带 `loop` 标签的素材仍需在目标片段里复听。
+Screening compares frequency balance, active duration and short-term dynamics when a comparable sound exists. It also checks the edges of one-shots and the joins of loops. The selection includes editorial choices, not a full listening review. Always audition a loop in context.
 
-音效来自 14 位作者的 20 个素材包。根据编号在 [catalog.json](../catalog.json) 找到作者、原名、来源页、附件链接和校验值，或直接点击[索引](catalog.md)中的作者。仅 `selected/` 中的音效按发布页的 [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) 标注收录。页面代码、图标和旧索引不在这一范围内。Lucide 图标许可附在生成的 HTML 中。
+The collection draws from 20 packs by 14 creators. Look up an ID in [catalog.json](../catalog.json) for the original filename, source page, download URL and checksums. See [What does CC0 mean?](../README.md#what-does-cc0-mean) for the scope of the dedication.
 
-## 更新音效与文档
+## Maintenance
 
-试听不需要 Node.js。维护时，在仓库根目录运行：
+Only maintainers need Node.js. From the repository root:
 
 ```sh
 npm install
-npm test
 npm run build
 node docs/generate.cjs
+npm test
 ```
 
-1. 新增音效前，核对原作者发布页和包内许可。只允许成片商用、未明确允许分发原始文件的素材不收录。保留原始附件与许可记录。
-2. 给新文件分配未用过的编号。把 WAV 放到 `selected/`，更新 `catalog.json` 和 `SOURCES.md`。统一输出为 48 kHz、24 位 PCM WAV，保留原始声道数。转码不会提升原始录音精度。
-3. `npm test` 检查目录、编号、来源数量、波形长度和 WAV 校验值。`npm run build` 从模板、样式、播放脚本、图标和索引生成 `index.html`。
-4. `node docs/generate.cjs` 更新音效索引、徽章和示例波形。核对首页数字与示例链接，界面变化时更新桌面和手机截图。源文件和生成结果一起提交。
+1. Check the creator's page and the license in the original package. Permission to use a sound in a finished video alone is not enough to redistribute the WAV. Keep the original package and license evidence.
+2. Assign an unused ID. Add the WAV to `selected/` and update `catalog.json` and `SOURCES.md`. Preserve the channel count when converting to 48 kHz, 24-bit PCM WAV. Use English for labels, categories and search tags.
+3. Rebuild `index.html` from the template, styles, playback code, icons and catalog. Regenerate the index, badges and preview waveforms. Check example links and counts, and refresh the desktop and mobile screenshots after UI changes.
+4. Run the tests to verify file membership, IDs, source counts, waveform lengths, language and WAV checksums. Commit both the source files and generated output.
 
-## 与 Auteur 配合
+## Auteur compatibility
 
-本仓库原名 `media-packs`。与 `Auteur` 同级放置，或通过 `AUTEUR_MEDIA_PACK` 指定路径。`audio/sfx/index.json` 和 `music/index.json` 仅供旧工程兼容，指向的私人素材不随本库提供。新音效以根目录的 `catalog.json` 为准。
+SoundBook was formerly named `media-packs`. The offline player reads only the main `catalog.json` and `selected/`. Private media is not distributed here. For older Auteur projects, point `AUTEUR_MEDIA_PACK` at the private media root with the original indexes and matching files. Those recordings are not covered by SoundBook's CC0 designation.
+
+The legacy [music metadata](../music/metadata.json) lists track IDs and checksums, not playback paths. The original `music/index.json` belongs with the private files. The [legacy effects index](../audio/sfx/index.json) is separate from the 305-sound catalog.
