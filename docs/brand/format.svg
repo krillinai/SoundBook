@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="138" height="24" viewBox="0 0 138 24">
+  <rect width="138" height="24" rx="5" fill="#252528"/>
+  <path fill="#ff7869" d="M5 0h35v24H5q-5 0-5-5V5q0-5 5-5Z"/>
+  <g font-family="Arial,sans-serif" font-size="12" font-weight="bold" text-anchor="middle">
+    <text x="20" y="16.5" fill="#211415">WAV</text>
+    <text x="89" y="16.5" fill="#f6f5f4">48 kHz · 24 bit</text>
+  </g>
+</svg>

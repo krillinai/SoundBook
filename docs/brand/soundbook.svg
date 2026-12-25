@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 96" width="580" height="96" role="img" aria-label="SoundBook">
+  <style>.word{fill:#151517}@media(prefers-color-scheme:dark){.word{fill:#f6f5f4}}</style>
+  <rect width="96" height="96" rx="22" fill="#ff7869"/>
+  <path d="M18 42v12m12-26v40m12-51v62m12-43v24m12-35v46m12-29v12" fill="none" stroke="#211415" stroke-width="8" stroke-linecap="round"/>
+  <defs>
+    <path id="o" fill-rule="evenodd" d="M24 0C10 0 0 10 0 24s10 24 24 24 24-10 24-24S38 0 24 0Zm0 11c7 0 11 5 11 13s-4 13-11 13-11-5-11-13 4-13 11-13Z"/>
+  </defs>
+  <g class="word">
+    <path d="M163 35h-13c-1-5-5-7-11-7-6 0-9 2-9 6 0 10 34 4 34 26 0 12-10 19-24 19-15 0-25-7-26-20h14c1 6 6 9 13 9 6 0 10-3 10-7 0-10-34-4-34-26 0-11 9-18 23-18 13 0 22 6 23 18Z"/>
+    <use href="#o" x="168" y="31"/>
+    <path d="M221 32h13v25q0 11 9 11t9-12V32h13v46h-13v-6q-5 7-14 7-17 0-17-19Z"/>
+    <path d="M272 32h12.5v6q5-7 14-7 17 0 17 19v28h-13V53q0-11-8.5-11-9 0-9 12v24h-13z"/>
+    <path fill-rule="evenodd" d="M355 15h13v63h-13v-6q-5 7-14 7c-12 0-21-10-21-24s9-24 21-24q9 0 14 7Zm-11 27c-7 0-11 5-11 13s4 13 11 13 11-5 11-13-4-13-11-13Z"/>
+    <g transform="translate(-18 0)">
+      <path fill-rule="evenodd" d="M394 18h26q21 0 21 16 0 9-9 13 11 3 11 14 0 17-22 17h-27zm13 11v13h12q9 0 9-6.5t-9-6.5zm0 23v15h13q10 0 10-7.5T420 52z"/>
+      <use href="#o" x="447" y="31"/><use href="#o" x="498" y="31"/>
+      <path d="M551 15h13v36l16-19h16l-18 20 19 26h-16l-12-17-5 5v12h-13z"/>
+    </g>
+  </g>
+</svg>

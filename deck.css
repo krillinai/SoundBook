@@ -1,16 +1,16 @@
-:root{--lime:#bafa84;--line:#313436;--muted:#a3aba9;scrollbar-color:#515754 #141516}
+:root{--accent:#ff7869;--line:#343438;--muted:#aaaab1;scrollbar-color:#56565b #151517}
 [hidden]{display:none!important}
-::selection{background:var(--lime);color:#141516}
-:focus-visible{outline:2px solid var(--lime);outline-offset:3px}
-input{caret-color:var(--lime);accent-color:var(--lime)}
-input::placeholder{color:#a3aba9}
+::selection{background:var(--accent);color:#151517}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+input{caret-color:var(--accent);accent-color:var(--accent)}
+input::placeholder{color:#aaaab1}
 main{width:min(1240px,92%);padding-top:0}
 header{min-height:80px;border-bottom:1px solid var(--line);gap:12px}
 #mark{display:flex}#mark svg{stroke-width:2.6;width:34px;height:34px}
 h1{font-size:26px;font-weight:740}
 #topSearch{margin:0 auto 0 32px;max-width:460px;height:40px;padding:0 15px}
 #topSearch span{display:flex}
-#license{font-size:13px;color:#c7ceca;margin-left:10px;padding-right:0}
+#license{font-size:13px;color:#cccbd0;margin-left:10px;padding-right:0}
 #license svg{width:14px}
 #deck{display:grid;align-items:center;grid-template-columns:166px minmax(192px,auto) minmax(320px,1fr);gap:30px;padding:32px 0;border-bottom:1px solid var(--line)}
 #art{height:auto;aspect-ratio:1;border-radius:6px;display:block}
@@ -20,30 +20,30 @@ h2{font-size:27px;line-height:1.25;max-width:285px;margin:0 0 8px;font-weight:65
 .transport{margin-top:24px;gap:12px}
 .transport button{width:36px;height:36px;padding:0;border-radius:50%}
 .transport svg{fill:currentColor;width:17px}
-#mainplay{width:46px;height:46px;background:var(--lime);color:#192113}
-#mainplay:hover,#seq:hover{background:#cffba8}
+#mainplay{width:46px;height:46px;background:var(--accent);color:#211415}
+#mainplay:hover,#seq:hover{background:#ff968a}
 #scope{padding-left:18px;min-width:0}
 #readout,#ruler{justify-content:space-between;font:12px ui-monospace,monospace}
 #readout{height:28px;margin-bottom:10px}
-#ruler{color:#a3aba9;padding-top:12px;font-size:11px}
-#ruler span{position:relative}#ruler span:before{position:absolute;content:'';top:-10px;width:1px;background:#636966;height:5px;left:50%}
+#ruler{color:#aaaab1;padding-top:12px;font-size:11px}
+#ruler span{position:relative}#ruler span:before{position:absolute;content:'';top:-10px;width:1px;background:#66666b;height:5px;left:50%}
 #ruler span:first-child:before{left:0}#ruler span:last-child:before{left:100%}
-#level{width:78px;height:4px;cursor:pointer}#mute{color:#c8cecb}
+#level{width:78px;height:4px;cursor:pointer}#mute{color:#ceccd0}
 #scrub{position:relative}#large{height:88px}
 #seek{position:absolute;inset:0;margin:0;width:100%;height:100%;opacity:0;cursor:crosshair}
-#scrub:has(:focus-visible){outline:1px solid var(--lime);outline-offset:4px}
+#scrub:has(:focus-visible){outline:1px solid var(--accent);outline-offset:4px}
 nav{gap:26px;margin:0;border-bottom:1px solid var(--line);height:68px}
-nav button:not(#seq){position:relative;border-radius:0;padding:0;height:100%;font-size:15px;font-weight:550;gap:7px;background:none;color:#b0b6b3}
+nav button:not(#seq){position:relative;border-radius:0;padding:0;height:100%;font-size:15px;font-weight:550;gap:7px;background:none;color:#b4b4ba}
 nav button:not(#seq):hover{color:white}
-nav button:not(#seq)[aria-pressed=true]{color:var(--lime)}
+nav button:not(#seq)[aria-pressed=true]{color:var(--accent)}
 nav button[aria-pressed=true]:after{position:absolute;content:'';bottom:-1px;height:2px;left:0;right:0;background:currentColor}
 nav small{font:12px ui-monospace,monospace;color:inherit}
-#seq{padding:0 16px;background:var(--lime)}
+#seq{padding:0 16px;background:var(--accent)}
 .tools{margin:16px 0;gap:10px}#count{margin-left:auto}
 select{font-size:13px;min-width:125px}#clear{color:var(--muted)}
 .row{grid-template-columns:40px 145px 90px minmax(50px,1fr) 65px 136px 36px 36px;padding:11px 4px;gap:12px}
-.row.current{background:#1e2320}.row.current .play{background:var(--lime);color:#192113}
-.row.active .play{background:var(--lime);color:#192113}.row.current .name{color:var(--lime)}
+.row.current{background:#2c2021}.row.current .play{background:var(--accent);color:#211415}
+.row.active .play{background:var(--accent);color:#211415}.row.current .name{color:var(--accent)}
 .wave{padding:0 6px}.wave canvas{opacity:.82}.current canvas,.row:hover canvas{opacity:1}
 .name{font-weight:600}.sub{margin-top:5px;font-size:11px}.cat{font-size:12px}
 .star:hover,.get:hover,.source:hover{color:white}

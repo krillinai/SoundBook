@@ -1,5 +1,5 @@
 let current, frameId;
-const tone = '#bafa84';
+const tone = getComputedStyle(document.documentElement).getPropertyValue('--accent').trim();
 const time = s => s.toFixed(2).padStart(5,'0');
 
 // Print a small, deterministic topographic sleeve from this clip's envelope.
@@ -8,7 +8,7 @@ function sleeve(d) {
   ctx.fillStyle=tone;ctx.fillRect(0,0,440,440);
   const phase=d.id.charCodeAt(0)*.27+Number(d.id.slice(1))*.05;
   ctx.save();ctx.translate(220,223);ctx.rotate(-.36);
-  ctx.lineWidth=2.4;ctx.strokeStyle='#192113';
+  ctx.lineWidth=2.4;ctx.strokeStyle='#211415';
   for(let z=0;z<50;z++) {
     ctx.beginPath();
     for(let i=0;i<144;i++) {
