@@ -38,12 +38,12 @@ git clone --depth 1 https://github.com/krillinai/SoundBook.git
 ```
 
 1. Double-click `index.html`. Keep `selected/` beside it. No installation or server is needed.
-2. Search for `page flip` and press **Play page** to compare four versions. Drag across the large waveform to hear the tail of a sound. Star your favorites.
+2. Open **Featured** for 30 picks, or stay in **All sounds** and choose a scene such as **Documents**. Search for `page flip` and press **Play page** to compare four versions. Star your favorites.
 3. Find the ID you liked, such as `B004`, and drag [B004.wav](selected/B004.wav) from the `selected/` folder into your editor.
 
 [![SoundBook desktop player with search, waveform, filters and favorites](docs/soundbook.png)](docs/soundbook.png)
 
-[Mobile view](docs/mobile.png) · [Search tips](docs/guide.md#find-a-sound) · [Browse all 305 effects](docs/catalog.md)
+[Mobile view](docs/mobile.png) · [Scene filters](docs/guide.md#scene-filters) · [Browse all 305 effects](docs/catalog.md)
 
 ## Sound gallery
 

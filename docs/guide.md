@@ -6,6 +6,14 @@
 
 Extract the whole repository and open `index.html`. Search and playback work offline. Selecting a creator opens the original source page online.
 
+### Scene filters
+
+**Featured** is a one-page selection of 30 sounds for common editing tasks. **Favorites** is your own saved list. All three tabs share the same filters.
+
+Choose one or more scene tags to include sounds matching **any** selected scene. For example, **Transitions** and **Documents** include both swishes and paper sounds. A page turn that fits both appears only once. Narrow the results with a category, duration or search term. **All scenes** clears just the scene tags. **Reset filters** clears all filters without leaving the tab.
+
+### Search examples
+
 | What you need | Search | Narrow it down |
 | --- | --- | --- |
 | One keystroke | `keyboard` | Choose **Under 0.5 s** to compare three single keys. |
@@ -46,7 +54,7 @@ npm test
 ```
 
 1. Check the creator's page and the license in the original package. Permission to use a sound in a finished video alone is not enough to redistribute the WAV. Keep the original package and license evidence.
-2. Assign an unused ID. Add the WAV to `selected/` and update `catalog.json` and `SOURCES.md`. Preserve the channel count when converting to 48 kHz, 24-bit PCM WAV. Use English for labels, categories and search tags.
+2. Assign an unused ID. Add the WAV to `selected/` and update `catalog.json` and `SOURCES.md`. Check its scene tags in [collections.cjs](../collections.cjs), which also sets the Featured order. Preserve the channel count when converting to 48 kHz, 24-bit PCM WAV. Use English for labels, categories and search tags.
 3. Rebuild `index.html` from the template, styles, playback code, icons and catalog. Regenerate the index, badges and preview waveforms. Check example links and counts, and refresh the desktop and mobile screenshots after UI changes.
 4. Run the tests to verify file membership, IDs, source counts, waveform lengths, language and WAV checksums. Commit both the source files and generated output.
 
