@@ -2,6 +2,7 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const {createHash} = require('node:crypto');
 const data = require('./catalog.json');
+const {featured, scenes} = require('./collections.cjs');
 process.chdir(__dirname);
 const ids = new Set(), sources = fs.readFileSync('SOURCES.md','utf8');
 const counts = new Map();
@@ -23,6 +24,17 @@ assert.deepEqual(new Map(listed.map(([,url,n])=>[url,Number(n)])), counts);
 const files=fs.readdirSync('selected').filter(f=>/\.wav$/i.test(f)).sort();
 assert.deepEqual(files,data.map(d=>d.id+'.wav').sort());
 console.log('selected',files.length,'sources',counts.size);
+assert(featured.length > 0 && featured.length < data.length);
+for (const [name, members] of Object.entries({featured, ...scenes})) {
+  assert(members.length && members.length === new Set(members).size, name);
+  for (const id of members) assert(ids.has(id), `${name}: unknown sound ${id}`);
+  assert(members.some(id => featured.includes(id)), `${name}: no featured sounds`);
+}
+assert.deepEqual(new Set(Object.values(scenes).flat()), ids, 'Missing scene tags');
+const html = fs.readFileSync('index.html','utf8');
+assert(html.includes(JSON.stringify({featured, scenes}).slice(1,-1)), 'Rebuild the player after editing collections');
+assert.doesNotMatch(fs.readFileSync('collections.cjs','utf8'), /\p{Script=Han}/u);
+console.log('featured',featured.length,'scenes',Object.keys(scenes).length);
 for (const file of ['README.md','SOURCES.md','docs/guide.md','docs/catalog.md','docs/generate.cjs','player.html.in','deck.js','catalog.json','index.html','music/metadata.json','audio/sfx/index.json']) {
   assert.doesNotMatch(fs.readFileSync(file,'utf8'), /\p{Script=Han}|\u3000|[\uff01-\uff5e]/u, file);
 }
