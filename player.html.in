@@ -4,8 +4,7 @@
 *{box-sizing:border-box}body{margin:0;color:#f4f4f2;background:#141516;font:14px -apple-system,BlinkMacSystemFont,sans-serif;color-scheme:dark}main{width:min(1180px,94%);margin:auto;padding:24px 0}header,nav,.tools,footer,.pager,button,a,.search{display:flex;align-items:center;gap:8px}h1{font-size:23px;margin:0}#mark svg{width:30px;height:30px;color:#bafa84}header small,footer,.sub,#count,.time,.source{color:#a3aba9;font-size:12px}header small{margin-left:8px}header a{margin-left:auto}button,a,select,input{color:inherit;background:none;font:inherit;text-decoration:none;border:none}button,a,select{height:36px;justify-content:center;border-radius:6px;cursor:pointer;padding:0 9px}button:hover,a:hover{background:#303335}button:disabled{opacity:.42;cursor:default}nav{margin:20px 0 12px;gap:5px}nav button{color:#b3bab8;padding:0 12px}nav [aria-pressed=true]{color:white;background:#353739}#seq{margin-left:auto;min-width:113px;color:#192113;background:#bbf889;font-weight:600}.tools{margin-bottom:14px}select,.search{background:#202223;border:1px solid #353839;height:38px;border-radius:6px;padding:0 11px}select{min-width:120px}.search{flex:1;color:#a6adab}.search input{color:#fff;min-width:0;width:100%;outline:none}.search:focus-within{border-color:#bafa84}#count{min-width:54px;text-align:right}.row{display:grid;grid-template-columns:40px 154px 85px minmax(50px,1fr) 61px 146px 36px 36px;gap:10px;align-items:center;border-bottom:1px solid #2c2e2f;padding:9px 6px}.row:hover{background:#1c1d1f}.row.active{background:#242c20}.row.active .play{background:#bcfa86;color:#151616}.play{background:#303334;width:34px;height:34px;border-radius:50%}.play svg{fill:currentColor;width:14px}.sub,.time{font:12px ui-monospace,monospace}.sub{margin-top:4px}.name{font-weight:550;font-size:14px}.cat{color:var(--tone);font-size:13px}.wave{padding:0;width:100%;min-width:0}canvas{width:100%;height:34px}.time{text-align:right}.source{overflow:hidden;white-space:nowrap;justify-content:flex-start}.source span{overflow:hidden;text-overflow:ellipsis}.source svg{width:13px;flex-shrink:0}.star,.get{color:#adb4b1}.star[aria-pressed=true] svg{fill:#fac966;color:#fac966}#results{border-top:1px solid #393d3b}.empty{text-align:center;color:#a5aaa9;padding:60px 0}footer{justify-content:space-between;margin-top:12px}.pager{font:13px ui-monospace,monospace}#notice{color:#fbb995;text-align:center}
 @media(max-width:940px){.row{grid-template-columns:36px 140px 72px minmax(44px,1fr) 54px 32px 32px 32px;gap:6px}.source span{display:none}.source svg{width:15px}header small{display:none}}
 @media(max-width:680px){main{padding:16px 0}header a{font-size:12px}h1{font-size:20px}nav{gap:1px;margin:14px 0 9px}nav button{font-size:13px;padding:0 6px}#seq{min-width:0}#seq svg,nav button svg,.cat,.time{display:none}.tools{flex-wrap:wrap;gap:6px}.search{flex:1 1 100%}select{flex:1;font-size:13px;min-width:0;padding:0 5px}.row{grid-template-columns:32px 106px minmax(32px,1fr) 27px 27px 27px;gap:4px;padding:8px 0}.name{font-size:13px}.sub{font-size:11px}.sub:after{content:' · ' attr(data-time)}.play{width:30px;height:30px}.source,.get,.star{padding:0 4px;justify-content:center}.pager{gap:2px}#count{min-width:50px}footer{gap:0}footer a{padding:0}}
-.row{row-gap:2px}.reason{grid-column:2/-1;color:#a8afac;font-size:12px;line-height:1.55}.reason strong{font-weight:500;color:#b5dc90;margin-right:10px}.reserve .reason strong{color:#eab888}.reason small{font-size:12px;color:#b7bfc1;margin-right:10px}.tools{flex-wrap:wrap}.search{min-width:190px}
-@media(max-width:680px){.reason{grid-column:1/-1;font-size:11px}.reason small{font-size:11px}nav button{padding:0 4px;font-size:12px}nav{flex-wrap:wrap}#count{display:none}select{max-width:31%;font-size:12px}#clear{padding:0 4px}.tools{gap:4px}}
+.search{min-width:190px}
 /*DECK_STYLE*/
 </style>
 <main><header><span id="mark"></span><h1>SoundBook</h1><label id="topSearch" class="search"></label><small id="stats"></small><a id="license" href="SOURCES.md" target="_blank">CC0 · 来源与许可</a></header>
@@ -16,32 +15,27 @@
  <div id="scope"><div id="readout"><span id="elapsed"></span><span id="volume"><button id="mute" title="静音"></button><input id="level" type="range" min="0" max="100" value="80" aria-label="音量"></span></div>
  <div id="scrub"><canvas id="large" width="1600" height="188"></canvas><input id="seek" aria-label="播放位置" type="range" min="0" max="1000" value="0"></div><div id="ruler"></div></div>
 </section>
-<nav><button id="selected"></button><button id="reserve"></button><button id="all">全部</button><button id="fav">收藏</button><button id="seq"></button></nav>
+<nav><button id="all">全部音效</button><button id="fav">收藏</button><button id="seq"></button></nav>
 <div class="tools"><label class="search"><input id="query" type="search" placeholder="搜索动作、音效、作者或编号" aria-label="搜索音效"></label><select id="category" aria-label="分类"><option value="">全部分类</option></select><select id="length" aria-label="时长"><option value="">所有时长</option><option value="short">短于 0.5 秒</option><option value="mid">0.5 至 2 秒</option><option value="long">超过 2 秒</option></select><button id="clear" title="重置筛选"></button><span id="count"></span></div>
 <div role="status" id="notice"></div><div id="results"></div><footer><span>48 kHz · 24 bit WAV</span><div class="pager"><button id="prev" title="上一页"></button><span id="page"></span><button id="next" title="下一页"></button></div></footer></main>
 <script>
 const {data,icons}=/*DATA*/;
 const $=id=>document.getElementById(id), all=new Map(data.map(d=>[d.id,d]));
 const highlights='W23 C06 P05 I01 K023 H001 U10 M005 B004 S021 F003 D011 Y012 X073 H011 S012 Y035'.split(' ');
-const selected=data.filter(d=>d.review.group==='入选');
-const picks=[...highlights.map(id=>all.get(id)).filter(d=>d?.review.group==='入选'),...selected.filter(d=>!highlights.includes(d.id))];
-const reserve=data.filter(d=>d.review.group!=='入选');
-const reason=document.createElement('select');reason.id='reason';reason.setAttribute('aria-label','未入选原因');reason.add(new Option('全部原因',''));
-for(const group of ['听感偏好','技术复核','风格偏离','剪辑适配','同类备选'])reason.add(new Option(group+' '+reserve.filter(d=>d.review.group===group).length,group));
-$('clear').before(reason);
+const tracks=[...highlights.map(id=>all.get(id)).filter(Boolean),...data.filter(d=>!highlights.includes(d.id))];
 const colors=['#b3e88c','#f1cb80','#f2a880','#83d8ed','#c2aff8','#a3cbff','#ffacbd'];
 const categories=[...new Set(data.map(d=>d.category))];
 const storage='auteur-cc0-sfx-favorites';let stars=new Set();
 try{stars=new Set(JSON.parse(localStorage.getItem(storage)||localStorage.getItem('cc0-sfx-01')||'[]').filter(id=>all.has(id)))}catch{}
-let mode='selected',page=0,items=[],audio=null,timer=0;const size=30;
-const tabs=['selected','reserve','all','fav'];
+let mode='all',page=0,items=[],audio=null,timer=0;const size=30;
+const tabs=['all','fav'];
 for(const cat of categories)$('category').add(new Option(cat,cat));
 $('mark').innerHTML=icons.AudioLines;$('stats').textContent=`${data.length} 条音效　·　${categories.length} 个分类　·　${new Set(data.map(d=>d.author)).size} 位作者`;
 $('topSearch').append($('query'));document.querySelector('.tools .search').remove();$('license').insertAdjacentHTML('beforeend',icons.ExternalLink);
 $('back').innerHTML=icons.SkipBack;$('forward').innerHTML=icons.SkipForward;$('mute').innerHTML=icons.Volume2;
 $('query').before(Object.assign(document.createElement('span'),{innerHTML:icons.Search}));
 $('clear').innerHTML=icons.RotateCcw;$('next').innerHTML=icons.ChevronRight;$('prev').innerHTML=icons.ChevronLeft;
-$('all').innerHTML='全部 <small>'+data.length+'</small>';$('reserve').innerHTML='未入选 <small>'+reserve.length+'</small>';$('selected').innerHTML='推荐 <small>'+picks.length+'</small>';
+$('all').innerHTML='全部音效 <small>'+data.length+'</small>';
 const words=d=>[d.id,d.label,d.category,d.tags,d.original,d.author].join(' ').toLowerCase();
 /*DECK_SCRIPT*/
 const seqLabel=()=>{$('seq').innerHTML=audio?icons.Square+'停止播放':icons.ListMusic+'顺序试听';$('mainplay').innerHTML=audio?icons.Square:icons.Play;$('mainplay').title=audio?'停止播放':'播放'};
@@ -53,8 +47,7 @@ function draw(c,d,color){const ctx=c.getContext('2d');c.width=864;c.height=68;ct
 function starLabel(){$('fav').innerHTML=icons.Star+'收藏'+(stars.size?' '+stars.size:'')}
 function render(){stop();$('notice').textContent='';starLabel();for(const tab of tabs)$(tab).setAttribute('aria-pressed',mode===tab);
  const input=$('query').value.toLowerCase().trim().split(/\s+/),cat=$('category').value,len=$('length').value;
- reason.hidden=mode!=='reserve';
- items=(mode==='selected'?picks:mode==='reserve'?reserve:data).filter(d=>(mode!=='fav'||stars.has(d.id))&&(reason.hidden||!reason.value||d.review.group===reason.value)&&(!cat||d.category===cat)&&(!len||len===(d.duration<.5?'short':d.duration<=2?'mid':'long'))&&input.every(q=>words(d).includes(q)));
+ items=tracks.filter(d=>(mode!=='fav'||stars.has(d.id))&&(!cat||d.category===cat)&&(!len||len===(d.duration<.5?'short':d.duration<=2?'mid':'long'))&&input.every(q=>words(d).includes(q)));
  const pages=Math.max(1,Math.ceil(items.length/size));page=Math.min(page,pages-1);$('prev').disabled=!page;$('next').disabled=page===pages-1;$('seq').disabled=!items.length;$('seq').title='顺序试听当前页';$('count').textContent=items.length+' 条';$('page').textContent=`${page+1} / ${pages}`;
  $('results').replaceChildren();if(!items.length)$('results').innerHTML='<div class="empty">'+(mode==='fav'&&!stars.size?'暂无收藏':'没有匹配的音效')+'</div>';
  for(const d of items.slice(page*size,page*size+size)){
@@ -67,16 +60,11 @@ function render(){stop();$('notice').textContent='';starLabel();for(const tab of
  }
  el('.play').onclick=el('.wave').onclick=()=>row.classList.contains('active')?stop():play(d);
  el('.star').onclick=()=>{if(stars.has(d.id))stars.delete(d.id);else stars.add(d.id);el('.star').setAttribute('aria-pressed',stars.has(d.id));try{localStorage.setItem(storage,JSON.stringify([...stars]))}catch{}starLabel();if(mode==='fav')render()};
- const note=document.createElement('div');note.className='reason';const group=document.createElement('strong'),ref=document.createElement('small');
- const r=d.review;group.textContent=r.group==='入选'?'推荐':r.group;ref.textContent=r.reference?'参考 '+r.reference:r.usage;
- if(r.group!=='入选')row.classList.add('reserve');note.append(group,ref,r.notes.join('；'));row.append(note);
- note.hidden=true;const detail=document.createElement('button');detail.className='detail';detail.innerHTML=icons.Info;detail.title='审核详情 '+d.id;detail.setAttribute('aria-expanded','false');
- detail.onclick=()=>{note.hidden=!note.hidden;detail.setAttribute('aria-expanded',!note.hidden)};note.before(detail);
  $('results').append(row);draw(el('canvas'),d,color)}
  showTrack(items[page*size]);}
-function reset(tab){mode=tab;page=0;reason.value=$('query').value=$('category').value=$('length').value='';render()}
+function reset(tab){mode=tab;page=0;$('query').value=$('category').value=$('length').value='';render()}
 for(const tab of tabs)$(tab).onclick=()=>reset(tab);
-for(const id of ['query','category','length','reason'])$(id).oninput=()=>{page=0;render()};
+for(const id of ['query','category','length'])$(id).oninput=()=>{page=0;render()};
 $('seq').onclick=()=>audio?stop():play(items[page*size],page*size);$('clear').onclick=()=>reset(mode);
 for(const id of ['prev','next'])$(id).onclick=()=>{page+=id==='prev'?-1:1;render();scrollTo(0,0)};
 render();
