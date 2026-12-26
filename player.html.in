@@ -1,93 +1,79 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SoundBook · CC0 Sound Effects</title>
-<style>
-*{box-sizing:border-box}body{margin:0;color:#f4f4f2;background:#151517;font:14px -apple-system,BlinkMacSystemFont,sans-serif;color-scheme:dark}main{width:min(1180px,94%);margin:auto;padding:24px 0}header,nav,.tools,footer,.pager,button,a,.search{display:flex;align-items:center;gap:8px}h1{font-size:23px;margin:0}#mark svg{width:30px;height:30px;color:var(--accent)}header small,footer,.sub,#count,.time,.source{color:var(--muted);font-size:12px}header small{margin-left:8px}header a{margin-left:auto}button,a,select,input{color:inherit;background:none;font:inherit;text-decoration:none;border:none}button,a,select{height:36px;justify-content:center;border-radius:6px;cursor:pointer;padding:0 9px}button:hover,a:hover{background:#323237}button:disabled{opacity:.42;cursor:default}nav{margin:20px 0 12px;gap:5px}nav button{color:#b9b8bd;padding:0 12px}nav [aria-pressed=true]{color:white;background:#353739}#seq{margin-left:auto;min-width:113px;color:#211415;background:var(--accent);font-weight:600}.tools{margin-bottom:14px}select,.search{background:#212124;border:1px solid #37373b;height:38px;border-radius:6px;padding:0 11px}select{min-width:120px}.search{flex:1;color:#acabb0}.search input{color:#fff;min-width:0;width:100%;outline:none}.search:focus-within{border-color:var(--accent)}#count{min-width:54px;text-align:right}.row{display:grid;grid-template-columns:40px 154px 85px minmax(50px,1fr) 61px 146px 36px 36px;gap:10px;align-items:center;border-bottom:1px solid #2c2e2f;padding:9px 6px}.row:hover{background:#1c1d1f}.row.active{background:#302223}.row.active .play{background:var(--accent);color:#151616}.play{background:#323236;width:34px;height:34px;border-radius:50%}.play svg{fill:currentColor;width:14px}.sub,.time{font:12px ui-monospace,monospace}.sub{margin-top:4px}.name{font-weight:550;font-size:14px}.cat{color:var(--tone);font-size:13px}.wave{padding:0;width:100%;min-width:0}canvas{width:100%;height:34px}.time{text-align:right}.source{overflow:hidden;white-space:nowrap;justify-content:flex-start}.source span{overflow:hidden;text-overflow:ellipsis}.source svg{width:13px;flex-shrink:0}.star,.get{color:#b3b2b7}.star[aria-pressed=true] svg{fill:#fac966;color:#fac966}#results{border-top:1px solid #3c3c40}.empty{text-align:center;color:#aaa9ad;padding:60px 0}footer{justify-content:space-between;margin-top:12px}.pager{font:13px ui-monospace,monospace}#notice{color:#fbb995;text-align:center}
-@media(max-width:940px){.row{grid-template-columns:36px 140px 72px minmax(44px,1fr) 54px 32px 32px 32px;gap:6px}.source span{display:none}.source svg{width:15px}header small{display:none}}
-@media(max-width:680px){main{padding:16px 0}header a{font-size:12px}h1{font-size:20px}nav{gap:1px;margin:14px 0 9px}nav button{font-size:13px;padding:0 6px}#seq{min-width:0}#seq svg,nav button svg,.cat,.time{display:none}.tools{flex-wrap:wrap;gap:6px}.search{flex:1 1 100%}select{flex:1;font-size:13px;min-width:0;padding:0 5px}.row{grid-template-columns:32px 106px minmax(32px,1fr) 27px 27px 27px;gap:4px;padding:8px 0}.name{font-size:13px}.sub{font-size:11px}.sub:after{content:' · ' attr(data-time)}.play{width:30px;height:30px}.source,.get,.star{padding:0 4px;justify-content:center}.pager{gap:2px}#count{min-width:50px}footer{gap:0}footer a{padding:0}}
-.search{min-width:190px}
-/*DECK_STYLE*/
-</style>
-<main><header><span id="mark"></span><h1>SoundBook</h1><label id="topSearch" class="search"></label><small id="stats"></small><a id="license" href="SOURCES.md" target="_blank">CC0 sources</a></header>
-<section id="deck" aria-label="Current sound">
- <canvas id="art" width="440" height="440" aria-hidden="true"></canvas>
- <div id="track"><h2 id="title"></h2><div id="meta"></div>
- <div class="transport"><button id="back" title="Previous sound"></button><button id="mainplay" title="Play"></button><button id="forward" title="Next sound"></button></div></div>
- <div id="scope"><div id="readout"><span id="elapsed"></span><span id="volume"><button id="mute" title="Mute"></button><input id="level" type="range" min="0" max="100" value="80" aria-label="Volume"></span></div>
- <div id="scrub"><canvas id="large" width="1600" height="188"></canvas><input id="seek" aria-label="Playback position" type="range" min="0" max="1000" value="0"></div><div id="ruler"></div></div>
-</section>
-<nav aria-label="Collections"><button id="all">All sounds</button><button id="featured">Featured</button><button id="fav">Favorites</button><button id="seq"></button></nav>
-<div id="scenes" role="group" aria-label="Scene filters"><button id="anyScene">All scenes</button></div>
-<div class="tools"><label class="search"><input id="query" type="search" placeholder="Search sounds, creators or IDs" aria-label="Search sounds"></label><select id="category" aria-label="Category"><option value="">All categories</option></select><select id="length" aria-label="Duration"><option value="">Any length</option><option value="short">Under 0.5 s</option><option value="mid">0.5 to 2 s</option><option value="long">Over 2 s</option></select><button id="clear" title="Reset filters"></button><span id="count"></span></div>
-<div role="status" id="notice"></div><div id="results"></div><footer><span>48 kHz · 24-bit WAV</span><div class="pager"><button id="prev" title="Previous page"></button><span id="page"></span><button id="next" title="Next page"></button></div></footer></main>
-<script>
-const {data,icons,featured,scenes}=/*DATA*/;
-const $=id=>document.getElementById(id), all=new Map(data.map(d=>[d.id,d]));
-const highlights='W23 C06 P05 I01 K023 H001 U10 M005 B004 S021 F003 D011 Y012 X073 H011 S012 Y035'.split(' ');
-const tracks=[...highlights.map(id=>all.get(id)).filter(Boolean),...data.filter(d=>!highlights.includes(d.id))];
-const colors=['#ff897d','#f1cb80','#f2a880','#83d8ed','#c2aff8','#a3cbff','#ffacbd'];
-const categories=[...new Set(data.map(d=>d.category))];
-const storage='auteur-cc0-sfx-favorites';let stars=new Set();
-try{stars=new Set(JSON.parse(localStorage.getItem(storage)||localStorage.getItem('cc0-sfx-01')||'[]').filter(id=>all.has(id)))}catch{}
-let mode='all',page=0,items=[],audio=null,timer=0;const size=30;
-const tabs=['all','featured','fav'];
-const picks=featured.map(id=>all.get(id));
-const selectedScenes=new Set();
-const sceneButtons=new Map();
-const sceneTags=new Map(data.map(d=>[d.id,[]]));
-for(const [name,ids] of Object.entries(scenes)){
-  for(const id of ids)sceneTags.get(id).push(name);
-  const button=document.createElement('button');
-  button.textContent=name;
-  button.onclick=()=>{
-    if(selectedScenes.has(name))selectedScenes.delete(name);else selectedScenes.add(name);
-    page=0;render();
-  };
-  sceneButtons.set(name,button);$('scenes').append(button);
-}
-$('anyScene').onclick=()=>{selectedScenes.clear();page=0;render()};
-for(const cat of categories)$('category').add(new Option(cat,cat));
-$('mark').innerHTML=icons.AudioLines;$('stats').textContent=`${data.length} sounds · ${categories.length} categories · ${new Set(data.map(d=>d.author)).size} creators`;
-$('topSearch').append($('query'));document.querySelector('.tools .search').remove();$('license').insertAdjacentHTML('beforeend',icons.ExternalLink);
-$('back').innerHTML=icons.SkipBack;$('forward').innerHTML=icons.SkipForward;$('mute').innerHTML=icons.Volume2;
-$('query').before(Object.assign(document.createElement('span'),{innerHTML:icons.Search}));
-$('clear').innerHTML=icons.RotateCcw;$('next').innerHTML=icons.ChevronRight;$('prev').innerHTML=icons.ChevronLeft;
-$('all').innerHTML='All sounds <small>'+data.length+'</small>';
-$('featured').innerHTML='Featured <small>'+picks.length+'</small>';
-const words=d=>[d.id,d.label,d.category,d.tags,d.original,d.author,...sceneTags.get(d.id)].join(' ').toLowerCase();
-/*DECK_SCRIPT*/
-const seqLabel=()=>{$('seq').title=audio?'Stop':'Play page';$('seq').innerHTML=(audio?icons.Square:icons.ListMusic)+$('seq').title;$('mainplay').innerHTML=audio?icons.Square:icons.Play;$('mainplay').title=audio?'Stop':'Play'};
-function stop(){clearTimeout(timer);if(audio){audio.onended=null;audio.pause();audio=null}const row=document.querySelector('.active');if(row){row.classList.remove('active');row.querySelector('.play').innerHTML=icons.Play}seqLabel()}
-function play(d,position=-1,offset=0){stop();showTrack(d);$('notice').textContent='';const row=$(d.id);row.classList.add('active');row.querySelector('.play').innerHTML=icons.Square;
- const a=audio=new Audio(d.file);a.volume=$('level').value/100;if(offset)a.currentTime=offset;seqLabel();tick(a);a.onended=()=>{if(position<0||position+1>=Math.min(items.length,(page+1)*size))return stop();timer=setTimeout(()=>play(items[position+1],position+1),380)};
- a.play().catch(()=>{if(audio===a){stop();$('notice').textContent='Cannot play '+d.file+'. Check the selected folder.'}})}
-function draw(c,d,color){const ctx=c.getContext('2d');c.width=864;c.height=68;ctx.fillStyle=color;d.wave.forEach((v,i)=>{const h=Math.max(2,v*64);ctx.fillRect(i*6,34-h/2,4,h)})}
-function starLabel(){$('fav').innerHTML=icons.Star+'Favorites'+(stars.size?' '+stars.size:'')}
-function render(){stop();$('notice').textContent='';starLabel();for(const tab of tabs)$(tab).setAttribute('aria-pressed',mode===tab);
- const input=$('query').value.toLowerCase().trim().split(/\s+/),cat=$('category').value,len=$('length').value;
- $('anyScene').setAttribute('aria-pressed',selectedScenes.size===0);
- for(const [name,button] of sceneButtons)button.setAttribute('aria-pressed',selectedScenes.has(name));
- const pool=mode==='featured'?picks:mode==='fav'?tracks.filter(d=>stars.has(d.id)):tracks;
- items=pool.filter(d=>(!selectedScenes.size||sceneTags.get(d.id).some(name=>selectedScenes.has(name)))
-   &&(!cat||d.category===cat)&&(!len||len===(d.duration<.5?'short':d.duration<=2?'mid':'long'))
-   &&input.every(q=>words(d).includes(q)));
- const pages=Math.max(1,Math.ceil(items.length/size));page=Math.min(page,pages-1);$('prev').disabled=!page;$('next').disabled=page===pages-1;$('seq').disabled=!items.length;$('count').textContent=items.length+(items.length===1?' sound':' sounds');$('page').textContent=`${page+1} / ${pages}`;
- $('results').replaceChildren();if(!items.length)$('results').innerHTML='<div class="empty">'+(mode==='fav'&&!stars.size?'No favorites yet':'No matching sounds')+'</div>';
- for(const d of items.slice(page*size,page*size+size)){
- const row=document.createElement('div'),color=colors[categories.indexOf(d.category)%colors.length];row.className='row';row.id=d.id;row.style.setProperty('--tone',color);
- const duration=d.duration.toFixed(2)+' s';row.innerHTML=`<button class="play" title="Play ${d.id}">${icons.Play}</button><div><div class="name"></div><div class="sub" data-time="${duration}">${d.id}</div></div><span class="cat"></span><button class="wave" title="Play ${d.id} · Peak at ${d.peakMs} ms"><canvas></canvas></button><span class="time">${duration}</span><a class="source" target="_blank" rel="noopener noreferrer"><span></span>${icons.ExternalLink}</a><button class="star" title="Favorite ${d.id}" aria-pressed="${stars.has(d.id)}">${icons.Star}</button><a class="get" title="Download ${d.id} WAV">${icons.Download}</a>`;
- const el=s=>row.querySelector(s);el('.name').textContent=d.label;el('.name').title=sceneTags.get(d.id).join(' · ')+'\n'+d.tags;el('.cat').textContent=d.category;el('.source').href=d.source;el('.source span').textContent=d.author;el('.source').title=d.author+' · '+d.original;el('.get').href=d.file;el('.get').download=d.id+'-'+d.label+'.wav';
- if(location.protocol==='file:'){
-   const link=el('.get');link.removeAttribute('download');link.target='_blank';link.rel='noopener';link.innerHTML=icons.FileAudio;
-   link.title=`Open ${d.id}.wav · Right-click to save`;link.onclick=stop;
- }
- el('.play').onclick=el('.wave').onclick=()=>row.classList.contains('active')?stop():play(d);
- el('.star').onclick=()=>{if(stars.has(d.id))stars.delete(d.id);else stars.add(d.id);el('.star').setAttribute('aria-pressed',stars.has(d.id));try{localStorage.setItem(storage,JSON.stringify([...stars]))}catch{}starLabel();if(mode==='fav')render()};
- $('results').append(row);draw(el('canvas'),d,color)}
- showTrack(items[page*size]);}
-function reset(){selectedScenes.clear();page=0;$('query').value=$('category').value=$('length').value='';render()}
-for(const tab of tabs)$(tab).onclick=()=>{mode=tab;page=0;render()};
-for(const id of ['query','category','length'])$(id).oninput=()=>{page=0;render()};
-$('seq').onclick=()=>audio?stop():play(items[page*size],page*size);$('clear').onclick=reset;
-for(const id of ['prev','next'])$(id).onclick=()=>{page+=id==='prev'?-1:1;render();scrollTo(0,0)};
-render();
-</script></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>SoundBook · CC0 Sound Effects</title>
+  <style>/*LIBRARY_STYLE*/</style>
+</head>
+<body>
+  <header>
+    <div class="shell mast">
+      <h1><img alt="SoundBook" src="data:image/svg+xml;base64,/*BRAND*/"></h1>
+      <label class="search">
+        <span data-icon="Search"></span>
+        <input id="query" type="search" placeholder="Find sounds, creators or IDs" aria-label="Search sounds, creators or IDs">
+        <kbd>/</kbd>
+      </label>
+      <span class="format">48 kHz · 24-bit WAV</span>
+      <a id="license" href="/*SOURCES*/" target="_blank" rel="noopener"><span data-icon="ShieldCheck"></span>CC0 sources<span data-icon="ExternalLink"></span></a>
+    </div>
+  </header>
+  <div class="shell layout">
+    <aside>
+      <h2>Categories</h2>
+      <div id="categories" role="group" aria-label="Categories"></div>
+    </aside>
+    <main>
+      <nav aria-label="Sound library">
+        <button id="all">All sounds <small></small></button>
+        <button id="featured"><span data-icon="Sparkles"></span>Featured <small></small></button>
+        <!--LOCAL--><button id="voice">Voice-over</button><!--ENDLOCAL-->
+        <button id="fav"><span data-icon="Star"></span>Favorites <small></small></button>
+        <button id="seq"></button>
+      </nav>
+      <div class="filters">
+        <div id="scenes" role="group" aria-label="Scenes (select one or more)">
+          <button id="anyScene">All scenes</button>
+        </div>
+        <div class="tools">
+          <label class="select category">
+            <select id="category" aria-label="Category"><option value="">All categories</option></select>
+            <span data-icon="ChevronDown"></span>
+          </label>
+          <button id="sceneToggle" aria-controls="scenes" aria-expanded="false"><span data-icon="SlidersHorizontal"></span><span id="sceneLabel">Scenes</span></button>
+          <label class="select">
+            <select id="length" aria-label="Duration">
+              <option value="">Any length</option><option value="short">Under 0.5 s</option>
+              <option value="mid">0.5 to 2 s</option><option value="long">Over 2 s</option>
+            </select>
+            <span data-icon="ChevronDown"></span>
+          </label>
+          <button id="clear" title="Reset filters" aria-label="Reset filters" data-icon="RotateCcw"></button>
+          <span id="count" role="status"></span>
+        </div>
+      </div>
+      <!--LOCAL--><div id="comparison" hidden>
+        <button class="listen" id="dry"></button>
+        <q id="line"></q>
+      </div><!--ENDLOCAL-->
+      <div class="columns grid" aria-hidden="true">
+        <span>Sound</span><span id="column">Category</span><span>Waveform</span><span class="time">Duration</span><span class="author">Source</span>
+      </div>
+      <div id="notice" role="alert"></div>
+      <div id="copied" role="status"></div>
+      <div id="results"></div>
+      <footer>
+        <button id="prev" aria-label="Previous page" data-icon="ChevronLeft"></button>
+        <span id="page"></span>
+        <button id="next" aria-label="Next page" data-icon="ChevronRight"></button>
+      </footer>
+    </main>
+  </div>
+  <script>
+    const library = /*DATA*/;
+    /*PLAYBACK_SCRIPT*/
+    /*LIBRARY_SCRIPT*/
+  </script>
+</body>
+</html>

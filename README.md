@@ -2,10 +2,9 @@
 
 <h1><img src="docs/brand/soundbook.svg" width="363" alt="SoundBook"></h1>
 
-**An offline sound effects library for video editors and motion designers**
+**[Listen to SoundBook online](https://krillinai.github.io/SoundBook/)** · [Use offline](#quick-start)
 
-Find a switch click, a page turn or a passing car.<br>
-Open `index.html` to search, listen and save favorites.
+Search 305 CC0 sound effects, compare waveforms and download the original WAVs.
 
 <p>
   <a href="docs/catalog.md"><img src="docs/brand/sounds.svg" height="22" alt="305 sounds"></a>
@@ -41,9 +40,9 @@ git clone --depth 1 https://github.com/krillinai/SoundBook.git
 2. Open **Featured** for 30 picks, or stay in **All sounds** and choose a scene such as **Documents**. Search for `page flip` and press **Play page** to compare four versions. Star your favorites.
 3. Find the ID you liked, such as `B004`, and drag [B004.wav](selected/B004.wav) from the `selected/` folder into your editor.
 
-[![SoundBook desktop player with search, waveform, filters and favorites](docs/soundbook.png)](docs/soundbook.png)
+[![SoundBook desktop player with search, waveforms, sharing and favorites](docs/pages-1366.png)](https://krillinai.github.io/SoundBook/)
 
-[Mobile view](docs/mobile.png) · [Scene filters](docs/guide.md#scene-filters) · [Browse all 305 effects](docs/catalog.md)
+[Mobile view](docs/pages-390.png) · [Sharing](docs/guide.md#share-a-sound) · [Scene filters](docs/guide.md#scene-filters) · [Browse all 305 effects](docs/catalog.md)
 
 ## Sound gallery
 

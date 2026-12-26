@@ -4,6 +4,12 @@
   "private": true,
   "type": "module",
   "description": "SoundBook · Searchable offline CC0 sound effects for editors.",
-  "scripts": {"build": "node build.cjs", "test": "node verify.cjs"},
+  "scripts": {
+    "build": "node build.cjs",
+    "build:local": "node build.cjs --local && node verify.cjs --local",
+    "build:pages": "node build.cjs --pages && node verify.cjs --pages",
+    "test": "node verify.cjs",
+    "render:voice": "node voice-over.cjs"
+  },
   "devDependencies": {"lucide": "1.8.0"}
 }

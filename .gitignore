@@ -11,3 +11,7 @@ sfx-index.json
 node_modules/
 *.zip
 __pycache__/
+.impeccable/review/
+/dist/
+/preview/
+/local.html
